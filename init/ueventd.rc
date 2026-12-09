@@ -144,6 +144,7 @@
 /sys/devices/platform/leds-mt65xx/leds/blue   delay_off      0664  system   system
 
 # Charging control
+/sys/class/power_supply/battery   battery_charging_enabled   0660  system   system
 /sys/class/power_supply/battery   input_suspend   0660  system   system
 
 #GPIO
