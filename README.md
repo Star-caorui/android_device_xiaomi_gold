@@ -7,7 +7,7 @@ Device tree for LineageOS 24.0 (Android 17). It is checked out at `device/xiaomi
 | Releases, what works, tested models | [lineageos-gold](https://github.com/Star-caorui/lineageos-gold#readme) |
 | Known issues, what is untested or not done | [GitHub Issues](https://github.com/Star-caorui/lineageos-gold/issues) |
 | How to build | [lineageos-gold](https://github.com/Star-caorui/lineageos-gold#building) |
-| Kernel and modules | Built by LineageOS's `build_kernel` from [android_kernel_xiaomi_gold_manifest](https://github.com/Star-caorui/android_kernel_xiaomi_gold_manifest#readme) (the sources, Google's GKI builds, and how the modules compare with stock's) |
+| Kernel and modules | Prebuilt, from a tag of [android_kernel_xiaomi_gold](https://github.com/Star-caorui/android_kernel_xiaomi_gold)'s `release` branch at `device/xiaomi/gold-kernel`; how it is built, on Google's GKI builds, and how the modules compare with stock's is in its [`kleaf/`](https://github.com/Star-caorui/android_kernel_xiaomi_gold/tree/lineage-24.0/kleaf#readme) |
 | Proprietary files | [android_vendor_xiaomi_gold](https://github.com/Star-caorui/android_vendor_xiaomi_gold/tree/lineage-24.0#readme) |
 
 ## Origin
