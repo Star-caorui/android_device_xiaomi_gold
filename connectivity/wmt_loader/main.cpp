@@ -31,8 +31,9 @@ constexpr char kChipIdProp[] = "persist.vendor.connsys.chipid";
 constexpr char kAdieChipIdProp[] = "vendor.connsys.adie.chipid";
 constexpr char kDriverReadyProp[] = "vendor.connsys.driver.ready";
 
-constexpr uid_t kAidShell = 2000;
-constexpr gid_t kAidSystem = 1000;
+// As stock's wmt_loader: the SoC's chip id is asked for up to 20 times, half a second apart
+constexpr int kChipIdTries = 20;
+constexpr auto kChipIdRetryDelay = std::chrono::milliseconds(500);
 
 // connectivity/common/common_detect/wmt_detect.h in the kernel modules
 constexpr unsigned kIocMagic = 'w';
@@ -56,9 +57,16 @@ int GetChipId(int fd) {
     int chip_id = strtoul(GetProperty(kChipIdProp, "").c_str(), nullptr, 16);
     if (chip_id > 0) return chip_id;
 
-    chip_id = ioctl(fd, COMBO_IOCTL_GET_SOC_CHIP_ID, 0);
-    if (chip_id > 0) SetProperty(kChipIdProp, StringPrintf("0x%04x", chip_id));
-    return chip_id;
+    for (int left = kChipIdTries - 1;; left--) {
+        chip_id = ioctl(fd, COMBO_IOCTL_GET_SOC_CHIP_ID, 0);
+        if (chip_id > 0) {
+            SetProperty(kChipIdProp, StringPrintf("0x%04x", chip_id));
+            return chip_id;
+        }
+        if (left == 0) return chip_id;
+        LOG(WARNING) << "Can't get the chip id (" << chip_id << "), " << left << " tries left";
+        std::this_thread::sleep_for(kChipIdRetryDelay);
+    }
 }
 
 bool InitDriver(int fd) {
@@ -105,10 +113,6 @@ int main() {
     {
         unique_fd fd = OpenDetectDev();
         if (!InitDriver(fd.get())) return EXIT_FAILURE;
-    }
-
-    for (const char* path : {"/proc/driver/wmt_dbg", "/proc/driver/wmt_aee"}) {
-        if (chown(path, kAidShell, kAidSystem) != 0) PLOG(ERROR) << "Can't chown " << path;
     }
 
     if (!SetProperty(kDriverReadyProp, "yes")) {
