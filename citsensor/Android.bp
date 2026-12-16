@@ -3,11 +3,27 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
+cc_library_shared {
+    name: "libhfmanagerwrapper",
+    vendor: true,
+    compile_multilib: "first",
+    srcs: ["hfmanagerwrapper.c"],
+    header_libs: ["libhardware_headers"],
+    shared_libs: ["liblog"],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-fvisibility=hidden",
+    ],
+}
+
 cc_binary {
     name: "citsensor-service",
     relative_install_path: "hw",
     vendor: true,
     init_rc: ["citsensor-service.rc"],
+    required: ["libhfmanagerwrapper"],
     srcs: ["service.cpp"],
     ldflags: ["-rdynamic"],
     shared_libs: [

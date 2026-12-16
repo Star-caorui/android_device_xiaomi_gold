@@ -387,6 +387,7 @@ PRODUCT_EXTRA_RECOVERY_KEYS += \
 PRODUCT_PACKAGES += \
     android.hardware.sensors-service.xiaomi-multihal \
     citsensor-service \
+    libhfmanagerwrapper \
     sensors.dynamic_sensor_hal \
     sensors.gold
 

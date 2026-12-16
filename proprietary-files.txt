@@ -674,7 +674,6 @@ vendor/lib64/libcapctrl.so
 # Sensors
 vendor/lib64/hw/vendor.xiaomi.sensor.citsensorservice@1.1-impl.so
 vendor/lib64/libhfmanager.so
-vendor/lib64/libhfmanagerwrapper.so
 vendor/lib64/libhwm.so
 vendor/lib64/libssccalapi.so
 vendor/lib64/vendor.xiaomi.sensor.citsensorservice@1.1.so
