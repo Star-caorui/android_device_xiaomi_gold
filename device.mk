@@ -91,6 +91,7 @@ PRODUCT_PACKAGES += \
     android.hardware.audio.parameter_parser.service
 
 PRODUCT_PACKAGES += \
+    libmisight \
     libxlog
 
 PRODUCT_PACKAGES += \
