@@ -1,0 +1,3 @@
+# wmt_loader enumerates and reads the CONNSYS RAM patch headers in /vendor/firmware
+# to answer /dev/stpwmt's srh_rom_patch requests.
+r_dir_file(wmt_loader, vendor_fw_file)

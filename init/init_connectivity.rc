@@ -11,12 +11,6 @@ service wmt_loader /vendor/bin/wmt_loader
     class early_hal
     user system
     group system
-    oneshot
-
-service wmt_launcher /vendor/bin/wmt_launcher -p /vendor/firmware/ -o 1
-    class early_hal
-    user system
-    group system
 
 on property:ro.build.type=eng
     write /sys/kernel/debug/tracing/tracing_on 1

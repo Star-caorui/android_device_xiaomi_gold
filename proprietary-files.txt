@@ -352,9 +352,6 @@ vendor/lib64/libispcameraca.so
 vendor/lib64/libmtcloader.so
 vendor/lib64/libtflite_mtk.so
 
-# Connectivity
-vendor/bin/wmt_launcher
-
 # DRM (Widevine)
 vendor/apex/com.google.android.widevine.nonupdatable.apex
 vendor/lib64/liboemcrypto.so
