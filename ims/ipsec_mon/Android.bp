@@ -1,0 +1,32 @@
+//
+// SPDX-FileCopyrightText: 2014 MediaTek Inc.
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0 AND GPL-2.0-or-later
+//
+
+cc_binary {
+    name: "ipsec_mon",
+    vendor: true,
+    init_rc: ["ipsec_mon.rc"],
+    srcs: [
+        "fork_exec_wrap.cpp",
+        "ifc_utils.cpp",
+        "ipsec_multilayer.cpp",
+        "ipxfrm.cpp",
+        "netutils_wrapper_interface.cpp",
+        "xfrm_forward.cpp",
+        "xfrm_policy.cpp",
+        "xfrm_state.cpp",
+    ],
+    local_include_dirs: ["include"],
+    cflags: [
+        "-DMOBIKE",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+    shared_libs: [
+        "libcutils",
+        "liblog",
+    ],
+}
