@@ -1,0 +1,28 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "vendor.mediatek.hardware.audio-impl",
+    vendor: true,
+    relative_install_path: "hw",
+    compile_multilib: "first",
+    srcs: ["MtkAudio.cpp"],
+    shared_libs: [
+        "//hardware/mediatek:vendor.mediatek.hardware.audio-V1-ndk",
+        "libbase",
+        "libbinder_ndk",
+        "libcutils",
+        "liblog",
+        "libutils",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+    ldflags: [
+        "-Wl,--no-undefined",
+    ],
+}

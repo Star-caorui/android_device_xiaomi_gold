@@ -93,7 +93,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libaudioprimarydevicehalifclient \
     libmisight \
-    libxlog
+    libxlog \
+    vendor.mediatek.hardware.audio-impl
 
 PRODUCT_PACKAGES += \
     libaecsw \
