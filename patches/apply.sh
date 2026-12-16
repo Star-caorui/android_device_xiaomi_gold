@@ -21,7 +21,7 @@ while IFS= read -r patch; do
     subject=$(awk '/^Subject: /{ s = $0; while ((getline l) > 0 && l ~ /^[ \t]/) s = s l; print s; exit }' "$patch" |
         sed 's/^Subject: \(\[PATCH[^]]*\] \)\{0,1\}//')
     change=$(sed -n 's/^Change-Id: //p' "$patch" | tail -1)
-    git=(git -C "$top/$project" -c user.name=Betterr -c user.email=51264180+Star-caorui@users.noreply.github.com)
+    git=(git -C "$top/$project" -c user.name=Betterr -c user.email=i@udp0.com)
     [ -d "$top/$project" ] || { echo "apply.sh: $project is not in $top" >&2; exit 1; }
     # grep reads it all: with -q it would stop at the match and fail git log on the pipe (pipefail)
     if [ -n "$change" ] && "${git[@]}" log -50 --format=%B | grep -x "Change-Id: $change" > /dev/null; then
