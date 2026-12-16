@@ -357,10 +357,12 @@ PRODUCT_COPY_FILES += \
 
 # Radio
 PRODUCT_PACKAGES += \
+    gsm0710muxd \
     libccci_util \
     libratconfig \
     libstorage_otp \
-    libsysenv
+    libsysenv \
+    muxreport
 
 PRODUCT_PACKAGES += \
     init.modem.rc \

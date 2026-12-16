@@ -1,0 +1,34 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    name: "gsm0710muxd",
+    vendor: true,
+    init_rc: ["gsm0710muxd.rc"],
+    srcs: [
+        "gsm0710muxd.c",
+        "gsm0710muxd_fc.c",
+    ],
+    header_libs: [
+        "gold_ccci_headers",
+    ],
+    shared_libs: [
+        "libcutils",
+        "liblog",
+    ],
+    cflags: [
+        "-DMUX_ANDROID",
+        "-D__CCMNI_SUPPORT__",
+        "-D__MUXD_FLOWCONTROL__",
+        "-DMTK_MUX_CHANNEL_64",
+        "-D__PRODUCTION_RELEASE__",
+        "-DFUSION_RILD",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-unused-parameter",
+        "-Wno-sign-compare",
+    ],
+}
