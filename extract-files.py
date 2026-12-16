@@ -11,7 +11,6 @@ from extract_utils.fixups_blob import (
 
 from extract_utils.fixups_lib import (
     lib_fixups,
-    lib_fixups_user_type,
 )
 
 from extract_utils.main import (
@@ -26,17 +25,6 @@ namespace_imports = [
     'hardware/mediatek/libmtkperf_client',
     'hardware/xiaomi',
 ]
-
-
-def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
-    return f'{lib}_{partition}' if partition == 'vendor' else None
-
-
-# The video call interface library exists in both system_ext and vendor.
-lib_fixups: lib_fixups_user_type = {
-    **lib_fixups,
-    'vendor.mediatek.hardware.videotelephony-V1-ndk': lib_fixup_vendor_suffix,
-}
 
 
 blob_fixups: blob_fixups_user_type = {

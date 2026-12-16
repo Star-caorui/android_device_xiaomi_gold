@@ -393,7 +393,8 @@ $(call inherit-product, hardware/mediatek/frameworks/mediatek-frameworks.mk)
 $(call inherit-product, hardware/lineage/compat/frameworks/compat.mk)
 
 PRODUCT_PACKAGES += \
-    ipsec_mon
+    ipsec_mon \
+    vtservice_aidl
 
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/permissions/privapp-permissions-com.mediatek.ims.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-com.mediatek.ims.xml \

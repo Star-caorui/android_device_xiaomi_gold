@@ -1,0 +1,29 @@
+/*
+ * SPDX-FileCopyrightText: The LineageOS Project
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+cc_binary {
+    name: "vtservice_aidl",
+    relative_install_path: "hw",
+    vendor: true,
+    init_rc: ["init.vtservice_aidl.rc"],
+    srcs: [
+        "VideoTelephony.cpp",
+        "service.cpp",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+    shared_libs: [
+        "libbase",
+        "libbinder_ndk",
+        "libcutils",
+        "libfmq",
+        "liblog",
+        "libutils",
+        "vendor.mediatek.hardware.videotelephony-V1-ndk",
+    ],
+}
