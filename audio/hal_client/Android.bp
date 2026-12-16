@@ -1,0 +1,27 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libaudioprimarydevicehalifclient",
+    vendor: true,
+    compile_multilib: "first",
+    srcs: ["MTKPrimaryDevicesHalClient.cpp"],
+    shared_libs: [
+        "android.hardware.audio.core-V2-ndk",
+        "libbinder_ndk",
+        "libcutils",
+        "liblog",
+        "libmedia_helper",
+        "libutils",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+    ldflags: [
+        "-Wl,--no-undefined",
+    ],
+}
