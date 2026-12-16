@@ -1,0 +1,82 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_headers {
+    name: "netdagent_headers",
+    vendor: true,
+    export_include_dirs: ["include"],
+}
+
+cc_library_shared {
+    name: "libforkexecwrap",
+    vendor: true,
+    compile_multilib: "first",
+    srcs: ["libforkexecwrap/fork_exec_wrap.c"],
+    header_libs: ["netdagent_headers"],
+    shared_libs: [
+        "libcutils",
+        "liblog",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-DMTK_LOGD_ENHANCE",
+    ],
+}
+
+cc_library_shared {
+    name: "libifcutils_mtk",
+    vendor: true,
+    compile_multilib: "first",
+    srcs: ["libifcutils_mtk/ifc_utils.c"],
+    header_libs: ["netdagent_headers"],
+    shared_libs: [
+        "libcutils",
+        "liblog",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+}
+
+cc_binary {
+    name: "netdagent",
+    vendor: true,
+    init_rc: ["netdagent.rc"],
+    vintf_fragments: ["CommandService.xml"],
+    srcs: [
+        "server/CommandController.cpp",
+        "server/CommandDispatch.cpp",
+        "server/CommandRespondor.cpp",
+        "server/CommandService.cpp",
+        "server/FirewallController.cpp",
+        "server/IptablesInterface.cpp",
+        "server/NetdagentUtils.cpp",
+        "server/NetlinkCommands.cpp",
+        "server/NetworkController.cpp",
+        "server/ThrottleController.cpp",
+        "server/main.cpp",
+    ],
+    local_include_dirs: ["server"],
+    header_libs: ["netdagent_headers"],
+    shared_libs: [
+        "libbase",
+        "libbinder_ndk",
+        "libcutils",
+        "libforkexecwrap",
+        "libifcutils_mtk",
+        "liblog",
+        "libutils",
+        "vendor.mediatek.hardware.netdagent-V1-ndk",
+    ],
+    cflags: [
+        "-Wall",
+        "-Werror",
+        "-Wno-varargs",
+    ],
+}

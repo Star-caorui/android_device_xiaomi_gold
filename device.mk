@@ -153,6 +153,7 @@ PRODUCT_COPY_FILES += \
 
 # Connectivity
 PRODUCT_PACKAGES += \
+    netdagent \
     wmt_loader
 
 # DRM (Clearkey)
