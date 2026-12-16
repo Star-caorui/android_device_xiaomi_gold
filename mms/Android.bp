@@ -1,0 +1,54 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    name: "vendor.mediatek.hardware.mms-service",
+    vendor: true,
+    relative_install_path: "hw",
+    compile_multilib: "64",
+    init_rc: ["vendor.mediatek.hardware.mms-service.rc"],
+    vintf_fragments: ["vendor.mediatek.hardware.mms-service.xml"],
+    srcs: [
+        "Mms.cpp",
+        "service.cpp",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+    shared_libs: [
+        "android.hardware.common-V2-ndk",
+        "libbase",
+        "libbinder_ndk",
+        "libcutils",
+        "libdpframework",
+        "liblog",
+        "libsync",
+        "vendor.mediatek.hardware.mms-V1-ndk",
+    ],
+    static_libs: [
+        "libaidlcommonsupport",
+    ],
+}
+
+// Compile-time link stubs superseded at install time by the prefer: true
+// prebuilts in vendor/xiaomi/gold.
+cc_library_shared {
+    name: "libdpframework",
+    vendor: true,
+    srcs: ["DpFrameworkStub.cpp"],
+    shared_libs: ["libcutils"],
+}
+
+cc_library_shared {
+    name: "vendor.mediatek.hardware.mms-V1-ndk",
+    vendor: true,
+    srcs: ["MmsAidlStub.cpp"],
+    shared_libs: [
+        "android.hardware.common-V2-ndk",
+        "libbinder_ndk",
+    ],
+}
