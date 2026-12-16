@@ -91,6 +91,9 @@ PRODUCT_PACKAGES += \
     android.hardware.audio.parameter_parser.service
 
 PRODUCT_PACKAGES += \
+    libxlog
+
+PRODUCT_PACKAGES += \
     libaecsw \
     libagc1sw \
     libagc2sw \

@@ -52,7 +52,6 @@ vendor/lib64/libmtkshifter_vendor.so
 vendor/lib64/libmisound.so
 vendor/lib64/libspeech_enh_lib.so;FIX_SONAME
 vendor/lib64/libspeechparser_vendor.so
-vendor/lib64/libxlog.so
 vendor/lib64/libmisight.so
 
 # Camera
