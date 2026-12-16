@@ -1,6 +1,213 @@
 {
   "Sensors": [
     {
+      "Name": "mtkcsCPU",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "TimeResolution": 1000
+    },
+    {
+      "Name": "mtktscharger",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "TimeResolution": 1000
+    },
+    {
+      "Name": "mtktsAP",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "TimeResolution": 1000
+    },
+    {
+      "Name": "mtktsbtsmdpa",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "TimeResolution": 1000
+    },
+    {
+      "Name": "mtktsbattery",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "TimeResolution": 1000
+    },
+    {
+      "Name": "VIRTUAL-SENSOR",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VirtualSensor": true,
+      "Formula": "WEIGHTED_AVG",
+      "Combination": ["mtktsAP", "mtkcsCPU", "mtktsbtsmdpa", "mtktscharger", "mtktsbattery"],
+      "Coefficient": ["0.056", "0.316", "0.250", "0.070", "0.231"],
+      "Offset": 928,
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "TimeResolution": 1000
+    },
+    {
+      "Name": "SCREEN",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VrThreshold": "NAN",
+      "Multiplier": 1,
+      "TimeResolution": 1000,
+      "ZoneName": "mtktsAP",
+      "TempPath": "/sys/class/thermal/thermal_message/screen_state"
+    },
+    {
+      "Name": "POLL-KEEPALIVE",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VirtualSensor": true,
+      "Formula": "WEIGHTED_AVG",
+      "Combination": ["0"],
+      "CombinationType": ["CONSTANT"],
+      "Coefficient": ["1.0"],
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "PollingDelay": 2000,
+      "PassiveDelay": 2000,
+      "TimeResolution": 1000,
+      "SendPowerHint": true
+    },
+    {
+      "Name": "SKIN-CPU-A",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VirtualSensor": true,
+      "Formula": "WEIGHTED_AVG",
+      "Combination": ["VIRTUAL-SENSOR"],
+      "Coefficient": ["1.0"],
+      "HotThreshold": ["NAN", 39.0, 41.0, 43.0, 46.0, "NAN", "NAN"],
+      "HotHysteresis": [0.0, 0.5, 0.5, 0.5, 2.0, 0.0, 0.0],
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "PollingDelay": 2000,
+      "PassiveDelay": 2000,
+      "TimeResolution": 1000,
+      "SendPowerHint": true,
+      "BindedCdevInfo": [
+        {
+          "CdevRequest": "devfreq-13000000.mali",
+          "LimitInfo": [0, 0, 0, 0, 2, 2, 2]
+        }
+      ]
+    },
+    {
+      "Name": "SKIN-CPU-B",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VirtualSensor": true,
+      "Formula": "WEIGHTED_AVG",
+      "Combination": ["VIRTUAL-SENSOR"],
+      "Coefficient": ["1.0"],
+      "HotThreshold": ["NAN", 40.0, 42.0, 45.0, 50.0, "NAN", "NAN"],
+      "HotHysteresis": [0.0, 0.5, 0.5, 0.5, 2.0, 0.0, 0.0],
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "PollingDelay": 2000,
+      "PassiveDelay": 2000,
+      "TimeResolution": 1000,
+      "SendPowerHint": true
+    },
+    {
+      "Name": "CHG-A",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VirtualSensor": true,
+      "Formula": "WEIGHTED_AVG",
+      "Combination": ["VIRTUAL-SENSOR"],
+      "Coefficient": ["1.0"],
+      "HotThreshold": ["NAN", 34.0, 39.0, 41.5, 46.0, "NAN", "NAN"],
+      "HotHysteresis": [0.0, 2.0, 2.0, 1.5, 3.0, 0.0, 0.0],
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "PollingDelay": 2000,
+      "PassiveDelay": 2000,
+      "TimeResolution": 1000,
+      "BindedCdevInfo": [
+        {
+          "CdevRequest": "mtk-cl-char_curr",
+          "LimitInfo": [0, 1, 4, 8, 15, 15, 15]
+        }
+      ]
+    },
+    {
+      "Name": "CHG-B",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VirtualSensor": true,
+      "Formula": "WEIGHTED_AVG",
+      "Combination": ["VIRTUAL-SENSOR"],
+      "Coefficient": ["1.0"],
+      "HotThreshold": ["NAN", 37.5, 40.0, 43.0, "NAN", "NAN", "NAN"],
+      "HotHysteresis": [0.0, 2.5, 1.0, 1.5, 0.0, 0.0, 0.0],
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "PollingDelay": 2000,
+      "PassiveDelay": 2000,
+      "TimeResolution": 1000,
+      "BindedCdevInfo": [
+        {
+          "CdevRequest": "mtk-cl-char_curr",
+          "LimitInfo": [0, 3, 5, 14, 14, 14, 14]
+        }
+      ]
+    },
+    {
+      "Name": "CHG-SCREEN-ON-A",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VirtualSensor": true,
+      "Formula": "MINIMUM",
+      "Combination": ["VIRTUAL-SENSOR", "SCREEN"],
+      "Coefficient": ["1.0", "200000"],
+      "HotThreshold": ["NAN", 32.0, 37.5, "NAN", "NAN", "NAN", "NAN"],
+      "HotHysteresis": [0.0, 2.0, 2.5, 0.0, 0.0, 0.0, 0.0],
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "PollingDelay": 2000,
+      "PassiveDelay": 2000,
+      "TimeResolution": 1000,
+      "BindedCdevInfo": [
+        {
+          "CdevRequest": "mtk-cl-char_curr",
+          "LimitInfo": [0, 5, 8, 8, 8, 8, 8]
+        }
+      ]
+    },
+    {
+      "Name": "CHG-SCREEN-ON-B",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VirtualSensor": true,
+      "Formula": "MINIMUM",
+      "Combination": ["VIRTUAL-SENSOR", "SCREEN"],
+      "Coefficient": ["1.0", "200000"],
+      "HotThreshold": ["NAN", 34.0, 39.0, "NAN", "NAN", "NAN", "NAN"],
+      "HotHysteresis": [0.0, 2.0, 2.0, 0.0, 0.0, 0.0, 0.0],
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "PollingDelay": 2000,
+      "PassiveDelay": 2000,
+      "TimeResolution": 1000,
+      "BindedCdevInfo": [
+        {
+          "CdevRequest": "mtk-cl-char_curr",
+          "LimitInfo": [0, 6, 10, 10, 10, 10, 10]
+        }
+      ]
+    },
+    {
       "Name": "CPU",
       "Type": "CPU",
       "ZoneName": "mtktscpu",
@@ -69,6 +276,12 @@
     {
       "Name": "devfreq-13000000.mali",
       "Type": "GPU"
+    },
+    {
+      "Name": "mtk-cl-char_curr",
+      "Type": "BATTERY",
+      "ReadPath": "/sys/class/power_supply/battery/charge_control_limit",
+      "WritePath": "/sys/class/power_supply/battery/charge_control_limit"
     }
   ]
 }

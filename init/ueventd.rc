@@ -145,7 +145,11 @@
 
 # Charging control
 /sys/class/power_supply/battery   battery_charging_enabled   0660  system   system
+/sys/class/power_supply/battery   charge_control_limit   0660  system   system
 /sys/class/power_supply/battery   input_suspend   0660  system   system
+
+# Thermal cooling devices
+/sys/class/thermal/cooling_device*   cur_state   0664  system   system
 
 #GPIO
 /dev/mtgpio               0600   radio      root

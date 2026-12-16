@@ -4,16 +4,16 @@
       "Name": "CPULittleClusterMaxFreq",
       "Path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq",
       "Values": [
-        "2000000",
-        "1812000",
-        "1645000",
-        "1500000",
+        "650000",
+        "862000",
+        "1048000",
         "1128000",
-        "968000",
-        "703000",
-        "500000"
+        "1393000",
+        "1645000",
+        "1812000",
+        "2000000"
       ],
-      "DefaultIndex": 0,
+      "DefaultIndex": 7,
       "ResetOnInit": true
     },
     {
@@ -36,17 +36,16 @@
       "Name": "CPUBigClusterMaxFreq",
       "Path": "/sys/devices/system/cpu/cpufreq/policy6/scaling_max_freq",
       "Values": [
-        "2600000",
-        "2400000",
-        "2203000",
-        "2118000",
-        "1837000",
-        "1418000",
-        "1129000",
+        "840000",
         "898000",
-        "725000"
+        "1274000",
+        "1418000",
+        "1650000",
+        "1837000",
+        "2118000",
+        "2600000"
       ],
-      "DefaultIndex": 0,
+      "DefaultIndex": 7,
       "ResetOnInit": true
     },
     {
@@ -63,6 +62,20 @@
         "725000"
       ],
       "DefaultIndex": 7,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "ThermalHotplug",
+      "Paths": [
+        "/sys/devices/system/cpu/cpu0/online",
+        "/sys/devices/system/cpu/cpu1/online",
+        "/sys/devices/system/cpu/cpu6/online"
+      ],
+      "Values": [
+        "0",
+        "1"
+      ],
+      "DefaultIndex": 1,
       "ResetOnInit": true
     },
     {
@@ -206,6 +219,96 @@
       "Node": "GPUExpensiveRendering",
       "Duration": 1200,
       "Value": "16"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN-CPU-A_LIGHT",
+      "Node": "CPULittleClusterMaxFreq",
+      "Duration": 0,
+      "Value": "1812000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN-CPU-A_LIGHT",
+      "Node": "CPUBigClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2118000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN-CPU-A_MODERATE",
+      "Node": "CPULittleClusterMaxFreq",
+      "Duration": 0,
+      "Value": "1393000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN-CPU-A_MODERATE",
+      "Node": "CPUBigClusterMaxFreq",
+      "Duration": 0,
+      "Value": "1650000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN-CPU-A_SEVERE",
+      "Node": "CPULittleClusterMaxFreq",
+      "Duration": 0,
+      "Value": "1048000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN-CPU-A_SEVERE",
+      "Node": "CPUBigClusterMaxFreq",
+      "Duration": 0,
+      "Value": "1274000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN-CPU-A_CRITICAL",
+      "Node": "CPULittleClusterMaxFreq",
+      "Duration": 0,
+      "Value": "650000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN-CPU-A_CRITICAL",
+      "Node": "CPUBigClusterMaxFreq",
+      "Duration": 0,
+      "Value": "840000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN-CPU-B_LIGHT",
+      "Node": "CPULittleClusterMaxFreq",
+      "Duration": 0,
+      "Value": "1645000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN-CPU-B_LIGHT",
+      "Node": "CPUBigClusterMaxFreq",
+      "Duration": 0,
+      "Value": "1837000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN-CPU-B_MODERATE",
+      "Node": "CPULittleClusterMaxFreq",
+      "Duration": 0,
+      "Value": "1128000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN-CPU-B_MODERATE",
+      "Node": "CPUBigClusterMaxFreq",
+      "Duration": 0,
+      "Value": "1418000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN-CPU-B_SEVERE",
+      "Node": "CPULittleClusterMaxFreq",
+      "Duration": 0,
+      "Value": "862000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN-CPU-B_SEVERE",
+      "Node": "CPUBigClusterMaxFreq",
+      "Duration": 0,
+      "Value": "898000"
+    },
+    {
+      "PowerHint": "THERMAL_SKIN-CPU-B_CRITICAL",
+      "Node": "ThermalHotplug",
+      "Duration": 0,
+      "Value": "0"
     }
   ],
   "AdpfConfig": [

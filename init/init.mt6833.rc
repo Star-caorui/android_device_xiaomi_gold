@@ -43,7 +43,6 @@ on late-init
 on charger
     write /sys/devices/platform/battery_meter/FG_daemon_log_level 7
     write /sys/bus/platform/devices/battery/FG_daemon_log_level 7
-    start mi_thermald
     start fuelgauged
     start fuelgauged_nvram
 
@@ -598,12 +597,8 @@ on post-fs-data
 
     chmod 0666 /dev/exm0
 
-	#Thermal
-	mkdir /data/vendor/.tp/ 0775 system system
-
-    mkdir /data/vendor/thermal/ 0775 system system
-    mkdir /data/vendor/thermal 0771 root system
-    mkdir /data/vendor/thermal/config 0771 root system
+    # libmtcloader, which the camera and the codecs use, reads its settings from here
+    mkdir /data/vendor/.tp/ 0775 system system
 
     mkdir /data/vendor/dolby 0770 media media
     chown system audio /dev/xlog
@@ -613,9 +608,6 @@ on post-fs-data
     chown root system /sys/class/misc/mcupm/mcupm_mobile_log
     chmod 0440 /dev/mcupm
     chown root system /dev/mcupm
-
-    start mi_thermald
-    chown system system /sys/class/thermal/thermal_message/sconfig
 
     #widevine driver node
     chmod 0660 /dev/drm_wv
@@ -883,8 +875,16 @@ on property:vendor.mtk.md1.status=reset
 on boot
     insmod /vendor/lib/modules/fpsgo.ko
 
-service mi_thermald /vendor/bin/mi_thermald
-    class main
-    user root
-    group system
-    seclabel u:r:mi_thermald:s0
+# The thermal HAL throttles. Its own rc starts it on boot, which charger mode does not reach.
+on late-init
+    setprop vendor.thermal.config thermal_info_config.json
+
+on property:vendor.all.modules.ready=1 && property:ro.bootmode=charger
+    setprop vendor.thermal.config thermal_info_config_charger.json
+    start vendor.thermal-hal
+
+# A new instance starts from "not throttled" and does not take back what the last one set.
+on property:init.svc.vendor.thermal-hal=restarting
+    write /sys/class/power_supply/battery/charge_control_limit 0
+    write /dev/thermal/cdev-by-name/devfreq-13000000.mali/cur_state 0
+    restart vendor.power-hal-aidl

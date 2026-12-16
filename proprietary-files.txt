@@ -632,11 +632,6 @@ vendor/lib64/libgz_uree.so
 vendor/lib64/libteecli.so
 vendor/lib64/libthha.so
 
-# Thermal
-vendor/bin/mi_thermald
-vendor/etc/thermal-chg-only.conf
-vendor/etc/thermald-devices.conf
-
 # Audio (Firmware)
 vendor/firmware/aw87xxx_acf.bin
 vendor/firmware/awinic_params.bin

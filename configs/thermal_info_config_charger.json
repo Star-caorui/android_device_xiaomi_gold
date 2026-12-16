@@ -1,0 +1,125 @@
+{
+  "Sensors": [
+    {
+      "Name": "mtkcsCPU",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "TimeResolution": 1000
+    },
+    {
+      "Name": "mtktscharger",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "TimeResolution": 1000
+    },
+    {
+      "Name": "mtktsAP",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "TimeResolution": 1000
+    },
+    {
+      "Name": "mtktsbtsmdpa",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "TimeResolution": 1000
+    },
+    {
+      "Name": "mtktsbattery",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "TimeResolution": 1000
+    },
+    {
+      "Name": "VIRTUAL-SENSOR",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VirtualSensor": true,
+      "Formula": "WEIGHTED_AVG",
+      "Combination": ["mtktsAP", "mtkcsCPU", "mtktsbtsmdpa", "mtktscharger", "mtktsbattery"],
+      "Coefficient": ["0.056", "0.316", "0.250", "0.070", "0.231"],
+      "Offset": 928,
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "TimeResolution": 1000
+    },
+    {
+      "Name": "POLL-KEEPALIVE",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VirtualSensor": true,
+      "Formula": "WEIGHTED_AVG",
+      "Combination": ["0"],
+      "CombinationType": ["CONSTANT"],
+      "Coefficient": ["1.0"],
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "PollingDelay": 2000,
+      "PassiveDelay": 2000,
+      "TimeResolution": 1000,
+      "SendPowerHint": true
+    },
+    {
+      "Name": "CHG-A",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VirtualSensor": true,
+      "Formula": "WEIGHTED_AVG",
+      "Combination": ["VIRTUAL-SENSOR"],
+      "Coefficient": ["1.0"],
+      "HotThreshold": ["NAN", 34.0, 38.0, 40.0, 42.0, "NAN", "NAN"],
+      "HotHysteresis": [0.0, 2.0, 2.0, 1.0, 1.0, 0.0, 0.0],
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "PollingDelay": 2000,
+      "PassiveDelay": 2000,
+      "TimeResolution": 1000,
+      "BindedCdevInfo": [
+        {
+          "CdevRequest": "mtk-cl-char_curr",
+          "LimitInfo": [0, 1, 5, 7, 12, 12, 12]
+        }
+      ]
+    },
+    {
+      "Name": "CHG-B",
+      "Type": "UNKNOWN",
+      "Hidden": true,
+      "VirtualSensor": true,
+      "Formula": "WEIGHTED_AVG",
+      "Combination": ["VIRTUAL-SENSOR"],
+      "Coefficient": ["1.0"],
+      "HotThreshold": ["NAN", 36.0, 39.0, 41.0, 44.0, "NAN", "NAN"],
+      "HotHysteresis": [0.0, 2.0, 1.0, 1.0, 2.0, 0.0, 0.0],
+      "VrThreshold": "NAN",
+      "Multiplier": 0.001,
+      "PollingDelay": 2000,
+      "PassiveDelay": 2000,
+      "TimeResolution": 1000,
+      "BindedCdevInfo": [
+        {
+          "CdevRequest": "mtk-cl-char_curr",
+          "LimitInfo": [0, 3, 6, 8, 15, 15, 15]
+        }
+      ]
+    }
+  ],
+  "CoolingDevices": [
+    {
+      "Name": "mtk-cl-char_curr",
+      "Type": "BATTERY",
+      "ReadPath": "/sys/class/power_supply/battery/charge_control_limit",
+      "WritePath": "/sys/class/power_supply/battery/charge_control_limit"
+    }
+  ]
+}
