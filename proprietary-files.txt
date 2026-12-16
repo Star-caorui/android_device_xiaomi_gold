@@ -5,9 +5,7 @@ vendor/bin/hw/android.hardware.audio.service-aidl.mediatek
 vendor/etc/init/android.hardware.audio.service-aidl.mediatek.rc
 vendor/etc/vintf/manifest/android.hardware.audio.effect.service-aidl.xml
 vendor/etc/vintf/manifest/android.hardware.audio.service-aidl.xml:vendor/etc/vintf/manifest/android.hardware.audio.service-aidl.mediatek.xml
-vendor/etc/vintf/manifest/bluetooth_audio.xml:vendor/etc/vintf/manifest/bluetooth_audio_mtk.xml
 vendor/lib64/android.hardware.audio.core-impl-mediatek.so
-vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so
 vendor/lib64/hw/android.hardware.audio.effect.aidl-impl-mediatek.so
 vendor/lib64/hw/android.hardware.soundtrigger3-impl.so
 vendor/lib64/hw/sound_trigger.primary.default.so
@@ -56,9 +54,6 @@ vendor/lib64/libspeech_enh_lib.so;FIX_SONAME
 vendor/lib64/libspeechparser_vendor.so
 vendor/lib64/libxlog.so
 vendor/lib64/libmisight.so
-
-# Bluetooth (Driver)
-vendor/lib64/libbluetooth_audio_session_aidl_mtk.so
 
 # Camera
 vendor/bin/hw/camerahalserver

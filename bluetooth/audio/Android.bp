@@ -1,0 +1,97 @@
+//
+// SPDX-FileCopyrightText: 2022 The Android Open Source Project
+// SPDX-FileCopyrightText: 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+genrule {
+    name: "gold_bt_audio_le_set_config_schemas_h",
+    tools: ["flatc"],
+    cmd: "$(location flatc) -o $(genDir) --cpp $(in)",
+    srcs: [
+        "session/audio_set_configurations.fbs",
+        "session/audio_set_scenarios.fbs",
+    ],
+    out: [
+        "audio_set_configurations_generated.h",
+        "audio_set_scenarios_generated.h",
+    ],
+}
+
+cc_library_shared {
+    name: "libbluetooth_audio_session_aidl_mtk",
+    vendor: true,
+    compile_multilib: "first",
+    srcs: [
+        "session/BluetoothAudioCodecs.cpp",
+        "session/BluetoothAudioSession.cpp",
+        "session/BluetoothHfpCodecsProvider.cpp",
+        "session/BluetoothLeAudioAseConfigurationSettingProvider.cpp",
+        "session/BluetoothLeAudioCodecsProvider.cpp",
+        "session/GetPresentationPositionTaskManager.cpp",
+    ],
+    export_include_dirs: ["session"],
+    header_libs: [
+        "libhardware_headers",
+        "libxsdc-utils",
+    ],
+    shared_libs: [
+        "android.hardware.bluetooth.audio-V4-ndk",
+        "libbase",
+        "libbinder_ndk",
+        "libcutils",
+        "libflatbuffers-cpp",
+        "libfmq",
+        "liblog",
+        "libxml2",
+    ],
+    generated_sources: [
+        "hfp_codec_capabilities",
+        "le_audio_codec_capabilities",
+    ],
+    generated_headers: [
+        "gold_bt_audio_le_set_config_schemas_h",
+        "hfp_codec_capabilities",
+        "le_audio_codec_capabilities",
+    ],
+    required: [
+        "aidl_audio_set_configurations_bfbs",
+        "aidl_audio_set_scenarios_bfbs",
+        "aidl_default_audio_set_configurations_json",
+        "aidl_default_audio_set_scenarios_json",
+        "hfp_codec_capabilities_xml",
+    ],
+}
+
+cc_library_shared {
+    name: "android.hardware.bluetooth.audio-impl-mediatek",
+    vendor: true,
+    compile_multilib: "first",
+    vintf_fragments: ["bluetooth_audio_mtk.xml"],
+    srcs: [
+        "A2dpOffloadAudioProvider.cpp",
+        "A2dpOffloadCodecAac.cpp",
+        "A2dpOffloadCodecFactory.cpp",
+        "A2dpOffloadCodecSbc.cpp",
+        "A2dpSoftwareAudioProvider.cpp",
+        "BluetoothAudioProvider.cpp",
+        "BluetoothAudioProviderFactory.cpp",
+        "HearingAidAudioProvider.cpp",
+        "HfpOffloadAudioProvider.cpp",
+        "HfpSoftwareAudioProvider.cpp",
+        "LeAudioOffloadAudioProvider.cpp",
+        "LeAudioSoftwareAudioProvider.cpp",
+        "service.cpp",
+    ],
+    export_include_dirs: ["."],
+    header_libs: ["libhardware_headers"],
+    shared_libs: [
+        "android.hardware.bluetooth.audio-V4-ndk",
+        "libbase",
+        "libbinder_ndk",
+        "libbluetooth_audio_session_aidl_mtk",
+        "libcutils",
+        "libfmq",
+        "liblog",
+    ],
+}
