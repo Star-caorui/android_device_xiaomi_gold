@@ -619,16 +619,12 @@ vendor/etc/init/init.cccimdinit.rc
 vendor/etc/init/init.cccirpcd.rc
 vendor/etc/init/muxreport.rc
 vendor/lib64/libcarrierconfig.so
-vendor/lib64/libccci_util.so
 vendor/lib64/libmipc.so
 vendor/lib64/libmtk-fusion-ril-prop-vsim.so
 vendor/lib64/libmtk-ril.so
 vendor/lib64/libmtkrilutils.so
 vendor/lib64/libmtkutils.so
-vendor/lib64/libratconfig.so
 vendor/lib64/librilfusion.so
-vendor/lib64/libstorage_otp.so
-vendor/lib64/libsysenv.so
 vendor/lib64/libtrm.so
 vendor/lib64/libvia-ril.so
 vendor/lib64/libwpfa.so

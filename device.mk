@@ -357,6 +357,12 @@ PRODUCT_COPY_FILES += \
 
 # Radio
 PRODUCT_PACKAGES += \
+    libccci_util \
+    libratconfig \
+    libstorage_otp \
+    libsysenv
+
+PRODUCT_PACKAGES += \
     init.modem.rc \
     mtkfusionrild \
     android.hardware.telephony.ims.prebuilt.xml

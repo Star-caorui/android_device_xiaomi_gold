@@ -1,0 +1,29 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libccci_util",
+    vendor: true,
+    compile_multilib: "64",
+    srcs: [
+        "ccci_lib.c",
+        "ccci_lib_platform.c",
+        "properties.c",
+    ],
+    header_libs: [
+        "gold_ccci_headers",
+    ],
+    export_header_lib_headers: [
+        "gold_ccci_headers",
+    ],
+    shared_libs: [
+        "liblog",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+}
