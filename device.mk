@@ -255,7 +255,7 @@ PRODUCT_PACKAGES += \
 
 # Charging
 PRODUCT_PACKAGES += \
-    init.batterysecret.rc
+    batterysecret
 
 # Kernel module loading
 PRODUCT_PACKAGES += \

@@ -637,9 +637,6 @@ vendor/bin/mi_thermald
 vendor/etc/thermal-chg-only.conf
 vendor/etc/thermald-devices.conf
 
-# Charging (Mi Turbo)
-vendor/bin/batterysecret
-
 # Audio (Firmware)
 vendor/firmware/aw87xxx_acf.bin
 vendor/firmware/awinic_params.bin

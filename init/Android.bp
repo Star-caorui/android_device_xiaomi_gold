@@ -119,10 +119,3 @@ prebuilt_etc {
     src: "init.insmod.mt6833.cfg",
     vendor: true,
 }
-
-prebuilt_etc {
-    name: "init.batterysecret.rc",
-    src: "init.batterysecret.rc",
-    sub_dir: "init/hw",
-    vendor: true,
-}

@@ -1,0 +1,20 @@
+//
+// SPDX-FileCopyrightText: 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    name: "batterysecret",
+    vendor: true,
+    init_rc: ["batterysecret.rc"],
+    srcs: ["batterysecret.cpp"],
+    shared_libs: [
+        "libcrypto",
+        "liblog",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+}
