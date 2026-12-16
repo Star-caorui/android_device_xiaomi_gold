@@ -171,11 +171,9 @@ vendor.mtk.vdec.waitkeyframeforplay=11
 vendor.mtk.vdec.decode.error.handle.mode=3
 
 # Neural Networks
-debug.mtk_tflite.target_nnapi=29
 ro.vendor.mtk_nn_support=1
 ro.vendor.mtk_nn.option=A,B,E,F,Z
 ro.vendor.mtk_nn_quant_preferred=1
-ro.vendor.mtk_nn_baseline_support=1
 
 # Picture Quality
 debug.mediatek.appgamepq_compress=1
