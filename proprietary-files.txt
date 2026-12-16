@@ -672,14 +672,11 @@ vendor/lib64/vendor.mediatek.hardware.mtkradioex.voice-V1-ndk.so
 vendor/lib64/libcapctrl.so
 
 # Sensors
-vendor/lib64/hw/sensors.mt6833.so
 vendor/lib64/hw/vendor.xiaomi.sensor.citsensorservice@1.1-impl.so
 vendor/lib64/libhfmanager.so
 vendor/lib64/libhfmanagerwrapper.so
 vendor/lib64/libhwm.so
-vendor/lib64/libsensor_custom.so
 vendor/lib64/libssccalapi.so
-vendor/lib64/sensors.touch.detect.so
 vendor/lib64/vendor.xiaomi.sensor.citsensorservice@1.1.so
 
 # Trusted Execution Environment (TEE)

@@ -172,14 +172,6 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/firmware/wifi.cfg': blob_fixup()
         .add_line_if_missing('SapCheckPmkidInDriver 0'),
 
-    # hardware/xiaomi's sensors HAL exposes the pick-up sensor as the standard pick-up
-    # gesture, but only knows it under this type name
-    'vendor/lib64/hw/sensors.mt6833.so': blob_fixup()
-        .binary_regex_replace(
-            br'xiaomi\.sensor\.pick_up\x00',
-            b'xiaomi.sensor.pickup\x00\x00',
-        ),
-
     # MediaTek's libformatter is installed as libformatter_mtk, because the platform now has
     # a library called libformatter of its own.
     ('vendor/lib64/libcodec2_mtk_vdec.so',
