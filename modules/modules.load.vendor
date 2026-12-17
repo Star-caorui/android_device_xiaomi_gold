@@ -3,9 +3,7 @@ mtk_irtx_pwm.ko
 memory-amms.ko
 reboot-mode.ko
 syscon-reboot-mode.ko
-cmdq-bdg-test.ko
 cmdq-sec-drv.ko
-cmdq-test.ko
 mdp_drv_mt6833.ko
 mtk-dvfsrc-start.ko
 btif_drv.ko
