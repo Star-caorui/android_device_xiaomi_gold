@@ -364,6 +364,18 @@ PRODUCT_PACKAGES += \
     libmnl.vendor
 
 PRODUCT_PACKAGES += \
+    libmtkconfig \
+    libmtkconfigutils \
+    libmtkcutils \
+    libmtkhardware_legacy \
+    libmtknetcap \
+    libmtknetutils \
+    libmtkproperty \
+    libmtkrillog \
+    libmtksysutils \
+    libmtktinyxml
+
+PRODUCT_PACKAGES += \
     GoldNrDc
 
 $(call inherit-product, hardware/mediatek/frameworks/mediatek-frameworks.mk)

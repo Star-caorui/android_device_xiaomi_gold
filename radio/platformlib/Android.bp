@@ -1,0 +1,143 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_headers {
+    name: "mtk_ril_platformlib_headers",
+    vendor: true,
+    export_include_dirs: ["include"],
+}
+
+cc_defaults {
+    name: "mtk_ril_platformlib_defaults",
+    vendor: true,
+    compile_multilib: "first",
+    header_libs: ["mtk_ril_platformlib_headers"],
+    export_header_lib_headers: ["mtk_ril_platformlib_headers"],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-missing-field-initializers",
+        "-Wno-sign-compare",
+        "-Wno-unused",
+        "-Wno-unused-parameter",
+    ],
+}
+
+cc_library_shared {
+    name: "libmtkrillog",
+    defaults: ["mtk_ril_platformlib_defaults"],
+    srcs: ["libmtkrillog/mtk_log.c"],
+    shared_libs: ["liblog"],
+}
+
+cc_library_shared {
+    name: "libmtkproperty",
+    defaults: ["mtk_ril_platformlib_defaults"],
+    srcs: ["libmtkproperty/mtk_properties.c"],
+    header_libs: ["libcutils_headers"],
+    static_libs: ["libcutils"],
+    shared_libs: ["libmtkrillog"],
+}
+
+cc_library_shared {
+    name: "libmtkconfig",
+    defaults: ["mtk_ril_platformlib_defaults"],
+    srcs: ["libmtkconfig/mtkconfig.c"],
+    local_include_dirs: ["libmtkconfig"],
+    header_libs: ["libcutils_headers"],
+    static_libs: ["libcutils"],
+    shared_libs: ["libmtkrillog"],
+}
+
+cc_library_shared {
+    name: "libmtkconfigutils",
+    defaults: ["mtk_ril_platformlib_defaults"],
+    srcs: ["libmtkconfigutils/mtkconfigutils.c"],
+    shared_libs: ["libmtkconfig"],
+}
+
+cc_library_shared {
+    name: "libmtkhardware_legacy",
+    defaults: ["mtk_ril_platformlib_defaults"],
+    srcs: ["libmtkhardware_legacy/power.c"],
+    shared_libs: ["libhardware_legacy"],
+}
+
+cc_library_shared {
+    name: "libmtknetcap",
+    defaults: ["mtk_ril_platformlib_defaults"],
+    srcs: ["libmtknetcap/net_cap.cpp"],
+    shared_libs: [
+        "libmtkrillog",
+        "libutils",
+    ],
+}
+
+cc_library_shared {
+    name: "libmtkcutils",
+    defaults: ["mtk_ril_platformlib_defaults"],
+    srcs: [
+        "libmtkcutils/android_get_control_file.cpp",
+        "libmtkcutils/native_handle.cpp",
+        "libmtkcutils/socket_local_client_unix.cpp",
+        "libmtkcutils/socket_local_server_unix.cpp",
+        "libmtkcutils/sockets.cpp",
+        "libmtkcutils/sockets_unix.cpp",
+        "libmtkcutils/strdup16to8.c",
+        "libmtkcutils/strdup8to16.c",
+        "libmtkcutils/uevent.cpp",
+    ],
+    header_libs: ["libcutils_headers"],
+    static_libs: ["libbase"],
+    shared_libs: ["libmtkrillog"],
+}
+
+cc_library_shared {
+    name: "libmtknetutils",
+    defaults: ["mtk_ril_platformlib_defaults"],
+    srcs: ["libmtknetutils/ifc_utils.c"],
+    header_libs: ["libcutils_headers"],
+    shared_libs: [
+        "libmtkrillog",
+        "libmtkproperty",
+    ],
+}
+
+cc_library_shared {
+    name: "libmtksysutils",
+    defaults: ["mtk_ril_platformlib_defaults"],
+    srcs: [
+        "libmtksysutils/FrameworkCommand.cpp",
+        "libmtksysutils/FrameworkListener.cpp",
+        "libmtksysutils/NetlinkEvent.cpp",
+        "libmtksysutils/NetlinkListener.cpp",
+        "libmtksysutils/ServiceManager.cpp",
+        "libmtksysutils/SocketClient.cpp",
+        "libmtksysutils/SocketListener.cpp",
+    ],
+    header_libs: [
+        "libbase_headers",
+        "libcutils_headers",
+    ],
+    shared_libs: [
+        "libmtkrillog",
+        "libmtkproperty",
+        "libmtkcutils",
+    ],
+}
+
+cc_library_shared {
+    name: "libmtktinyxml",
+    defaults: ["mtk_ril_platformlib_defaults"],
+    local_include_dirs: ["include/tinyxml"],
+    export_include_dirs: ["include/tinyxml"],
+    srcs: [
+        "libmtktinyxml/tinystr.cpp",
+        "libmtktinyxml/tinyxml.cpp",
+        "libmtktinyxml/tinyxmlerror.cpp",
+        "libmtktinyxml/tinyxmlparser.cpp",
+    ],
+}
