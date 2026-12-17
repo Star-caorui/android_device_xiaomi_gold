@@ -27,26 +27,6 @@ namespace_imports = [
     'hardware/xiaomi',
 ]
 
-# Stock's copies of the Codec2 support libraries, which proprietary-files.txt installs as
-# <name>-v35.so. Nothing uses them any more except Dolby's tuning service, through
-# libstagefright_foundation-v35.so.
-codec2_stock_libs = (
-    'libcodec2',
-    'libcodec2_aidl',
-    'libcodec2_hal_common',
-    'libcodec2_hidl@1.0',
-    'libcodec2_hidl@1.1',
-    'libcodec2_hidl@1.2',
-    'libcodec2_hidl_plugin',
-    'libcodec2_soft_common',
-    'libcodec2_vndk',
-    'libsfplugin_ccodec_utils',
-    'libstagefright_aidl_bufferpool2',
-    'libstagefright_bufferpool@2.0.1',
-    'libstagefright_bufferqueue_helper',
-    'libstagefright_foundation',
-)
-
 
 def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
     return f'{lib}_{partition}' if partition == 'vendor' else None
@@ -57,13 +37,6 @@ lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
     'vendor.mediatek.hardware.videotelephony-V1-ndk': lib_fixup_vendor_suffix,
 }
-
-
-def codec2_fixup() -> blob_fixup:
-    fixup = blob_fixup()
-    for lib in codec2_stock_libs:
-        fixup = fixup.replace_needed(f'{lib}.so', f'{lib}-v35.so')
-    return fixup
 
 
 blob_fixups: blob_fixups_user_type = {
@@ -88,13 +61,6 @@ blob_fixups: blob_fixups_user_type = {
      'vendor/lib64/soundfx/libswspatializeraidl.so'): blob_fixup()
         .replace_needed('libaudio_aidl_conversion_common_ndk.so',
                         'libaudio_aidl_conversion_common_ndk_prebuilt.so'),
-
-    # These two create ALooper and ABuffer objects themselves, so they keep the stock copy
-    # of the library that defines them.
-    ('vendor/lib64/libdlbdsservice.so',
-     'vendor/lib64/libdlbpreg.so'): blob_fixup()
-        .replace_needed('libstagefright_foundation.so',
-                        'libstagefright_foundation-v35.so'),
 
     'vendor/lib64/android.hardware.audio.core-impl-mediatek.so': blob_fixup()
         .add_needed('libaudioutils_shim.so')
@@ -215,8 +181,6 @@ blob_fixups: blob_fixups_user_type = {
             br'xiaomi\.sensor\.pick_up\x00',
             b'xiaomi.sensor.pickup\x00\x00',
         ),
-
-    tuple(f'vendor/lib64/{lib}-v35.so' for lib in codec2_stock_libs): codec2_fixup(),
 
     # MediaTek's libformatter is installed as libformatter_mtk, because the platform now has
     # a library called libformatter of its own.
