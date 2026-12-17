@@ -238,6 +238,8 @@ PRODUCT_PACKAGES += \
 
 # Kernel module loading
 PRODUCT_PACKAGES += \
+    init.insmod.mt6833.cfg \
+    init.insmod.sh \
     init.mtkgki.rc
 
 # Keymint

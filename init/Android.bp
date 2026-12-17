@@ -95,6 +95,18 @@ prebuilt_etc {
     vendor: true,
 }
 
+sh_binary {
+    name: "init.insmod.sh",
+    src: "init.insmod.sh",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "init.insmod.mt6833.cfg",
+    src: "init.insmod.mt6833.cfg",
+    vendor: true,
+}
+
 prebuilt_etc {
     name: "init.batterysecret.rc",
     src: "init.batterysecret.rc",
