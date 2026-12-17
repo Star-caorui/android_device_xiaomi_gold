@@ -105,6 +105,14 @@ blob_fixups: blob_fixups_user_type = {
         )
         .replace_needed('libmnl.so', 'libmnl_mtk.so'),
 
+    # MediaTek's packet filter for Wi-Fi calling loads libmnetlink_v104.so, stock's copy of
+    # libmnl 1.0.4 under another name, with dlopen(). It gets the platform's libmnl instead.
+    'vendor/lib64/libwpfa.so': blob_fixup()
+        .binary_regex_replace(
+            br'libmnetlink_v104\.so\x00',
+            b'libmnl.so' + b'\x00' * 11,
+        ),
+
     ('vendor/lib64/libcam.utils.sensorprovider.so',
      'vendor/lib64/libaalservice.so'): blob_fixup()
         .replace_needed(

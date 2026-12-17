@@ -336,6 +336,9 @@ PRODUCT_PACKAGES += \
     android.hardware.telephony.ims.prebuilt.xml
 
 PRODUCT_PACKAGES += \
+    libmnl.vendor
+
+PRODUCT_PACKAGES += \
     GoldNrDc
 
 $(call inherit-product, hardware/mediatek/frameworks/mediatek-frameworks.mk)
