@@ -79,7 +79,6 @@ teeperf.ko
 mtk_iommu_util.ko
 iommu_secure.ko
 iommu_debug.ko
-iommu_test.ko
 rtc-mt6397.ko
 system_heap.ko
 mtk_dramc.ko
@@ -146,12 +145,6 @@ mtk_panel_ext.ko
 mtk_disp_notify.ko
 drm_dma_helper.ko
 drm_display_helper.ko
-panel-truly-td4330-vdo.ko
-panel-truly-ft8756-vdo.ko
-panel-nt35695b-auo-vdo.ko
-panel-truly-td4330-cmd.ko
-panel-samsung-s68fc01-vdo-aod.ko
-panel-tianma-nt36672c-cphy-vdo-90hz-rt4801.ko
 spi_slave.ko
 device-apc-common.ko
 device-apc-mt6833.ko
@@ -160,7 +153,6 @@ panel-n17-42-0d-0b-dsc-vdo.ko
 panel-n17-36-0f-0c-dsc-vdo.ko
 mediatek-drm.ko
 spi-mt65xx.ko
-aee_rs.ko
 mtk-cmdq-drv-ext.ko
 cmdq-platform-mt6833.ko
 clkbuf.ko
