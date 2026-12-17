@@ -1963,7 +1963,6 @@ vendor/lib64/libconnfem.so
 vendor/lib64/libcustom_nvram.so
 vendor/lib64/libfile_op.so
 vendor/lib64/libnvram.so
-vendor/lib64/libnvram_sec.so
 
 # Dolby
 vendor/bin/hw/vendor.dolby.dms.service

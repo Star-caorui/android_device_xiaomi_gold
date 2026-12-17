@@ -284,6 +284,10 @@ PRODUCT_PACKAGES += \
     libstagefright_bufferqueue_helper.vendor \
     libstagefright_foundation.vendor
 
+# NVRAM
+PRODUCT_PACKAGES += \
+    libnvram_sec
+
 # Overlays
 ENABLE_VENDOR_RIL_SERVICE := true
 TARGET_BOARD_PLATFORM := mt6833
