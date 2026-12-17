@@ -34,7 +34,6 @@ vendor/firmware/awinic_params.bin
 vendor/firmware/awinic_sinwave_params.bin
 vendor/firmware/sipa.bin
 vendor/lib64/hw/audio.primary.mt6833.so
-vendor/lib64/hw/audio.r_submix.mt6833.so
 vendor/lib64/hw/awinic.audio.effect.so;FIX_SONAME
 vendor/lib64/libMtkSpeechEnh.so
 vendor/lib64/lib_iir.so
@@ -57,8 +56,6 @@ vendor/lib64/libmsbc_mtk.so
 vendor/lib64/libmtklimiter_vendor.so
 vendor/lib64/libmtkshifter_vendor.so
 vendor/lib64/libmisound.so
-vendor/lib64/libnxp_extamp_intf.so
-vendor/lib64/librt_extamp_intf.so
 vendor/lib64/libspeech_enh_lib.so;FIX_SONAME
 vendor/lib64/libspeechparser_vendor.so
 vendor/lib64/libxlog.so
