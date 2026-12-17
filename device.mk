@@ -388,6 +388,10 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/mediatek/wlan/wifi_hal \
     hardware/xiaomi
 
+# TEE
+PRODUCT_PACKAGES += \
+    miteelog
+
 # Thermal
 PRODUCT_PACKAGES += \
     android.hardware.thermal-service.mediatek

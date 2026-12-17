@@ -2479,9 +2479,7 @@ vendor/firmware/gt9916r_ts_fw_tm.bin
 
 # Trusted Execution Environment (TEE)
 vendor/lib/libgz_uree.so
-vendor/bin/miteelog
 vendor/bin/tee-supplicant
-vendor/etc/init/miteelog.rc
 vendor/etc/init/tee-supplicant.rc
 vendor/lib64/libTEECommon.so
 vendor/lib64/libgz_gp_client.so
