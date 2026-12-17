@@ -358,6 +358,7 @@ PRODUCT_COPY_FILES += \
 # Radio
 PRODUCT_PACKAGES += \
     init.modem.rc \
+    mtkfusionrild \
     android.hardware.telephony.ims.prebuilt.xml
 
 PRODUCT_PACKAGES += \

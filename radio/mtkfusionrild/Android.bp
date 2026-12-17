@@ -1,0 +1,24 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    name: "mtkfusionrild",
+    relative_install_path: "hw",
+    vendor: true,
+    init_rc: ["mtkrild.rc"],
+    srcs: ["rild.cpp"],
+    header_libs: ["mtk_ril_platformlib_headers"],
+    shared_libs: [
+        "libdl",
+        "libmtkconfigutils",
+        "libmtkproperty",
+        "libmtkrillog",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+}
