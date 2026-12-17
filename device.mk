@@ -78,7 +78,8 @@ PRODUCT_SHIPPING_API_LEVEL := 33
 # Audio
 PRODUCT_PACKAGES += \
     audio.bluetooth.default \
-    audio_policy.stub
+    audio_policy.stub \
+    libnbaio_mono
 
 PRODUCT_PACKAGES += \
     MtkInCallService
