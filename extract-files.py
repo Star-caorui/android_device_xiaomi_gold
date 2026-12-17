@@ -208,15 +208,6 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/firmware/wifi.cfg': blob_fixup()
         .add_line_if_missing('SapCheckPmkidInDriver 0'),
 
-    # BT_VND_OP_USERIAL_CLOSE takes no parameter, and the HAL passes nullptr, but this
-    # library reads a flag from it before closing the UART. Use 0 (a normal close)
-    # instead: ldrb w0, [x19] -> mov w0, wzr
-    'vendor/lib64/libbt-vendor.so': blob_fixup()
-        .binary_regex_replace(
-            b'\x3c\x00\x00\x94\x60\x02\x40\x39\x5a\x00\x00\x94',
-            b'\x3c\x00\x00\x94\xe0\x03\x1f\x2a\x5a\x00\x00\x94',
-        ),
-
     # hardware/xiaomi's sensors HAL exposes the pick-up sensor as the standard pick-up
     # gesture, but only knows it under this type name
     'vendor/lib64/hw/sensors.mt6833.so': blob_fixup()

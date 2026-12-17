@@ -344,8 +344,6 @@ vendor/etc/le_audio_codec_capabilities.xml
 
 # Bluetooth (Driver)
 vendor/lib64/libbluetooth_audio_session_aidl_mtk.so
-vendor/lib64/libbluetooth_mtk.so
-vendor/lib64/libbt-vendor.so
 
 # Bluetooth (Firmware)
 vendor/firmware/BT_FW.cfg
