@@ -30,4 +30,8 @@ SPDX-License-Identifier: Apache-2.0
         <item>0</item>
         <item>0</item>
     </integer-array>
+
+    <!-- Cap internal screen recorder framerate and AVC level to match MT6833 encoder limits -->
+    <integer name="config_screenRecorderMaxFramerate">30</integer>
+    <string name="config_screenRecorderAVCProfileLevel" translatable="false">3.1</string>
 </resources>
