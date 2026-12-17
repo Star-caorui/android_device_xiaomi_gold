@@ -79,6 +79,7 @@ PRODUCT_SHIPPING_API_LEVEL := 33
 PRODUCT_PACKAGES += \
     audio.bluetooth.default \
     audio_policy.stub \
+    libaudiotoolkit_vendor \
     libnbaio_mono
 
 PRODUCT_PACKAGES += \

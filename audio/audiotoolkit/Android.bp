@@ -1,0 +1,22 @@
+//
+// SPDX-FileCopyrightText: 2016 The Android Open Source Project
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libaudiotoolkit_vendor",
+    vendor: true,
+    compile_multilib: "first",
+    srcs: ["AudioToolkit.cpp"],
+    shared_libs: [
+        "libcutils",
+        "liblog",
+        "libutils",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+}
