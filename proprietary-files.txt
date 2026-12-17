@@ -67,7 +67,6 @@ vendor/lib64/libmisight.so
 vendor/etc/misound_res.bin
 vendor/etc/misound_res_headphone.bin
 vendor/etc/misound_res_spk.bin
-vendor/lib64/libbluetooth_mtk_pure.so
 
 # Audio (Configs)
 vendor/etc/a2dp_audio_policy_configuration.xml

@@ -80,6 +80,7 @@ PRODUCT_PACKAGES += \
     audio.bluetooth.default \
     audio_policy.stub \
     libaudiotoolkit_vendor \
+    libbluetooth_mtk_pure \
     libnbaio_mono
 
 PRODUCT_PACKAGES += \
