@@ -1,0 +1,38 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_defaults {
+    name: "gold_codec2_service_defaults",
+    vendor: true,
+    relative_install_path: "hw",
+    compile_multilib: "first",
+    defaults: [
+        "libcodec2-hidl-defaults",
+        "libcodec2-aidl-defaults",
+    ],
+    shared_libs: [
+        "libbinder",
+        "libbinder_ndk",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+}
+
+cc_binary {
+    name: "android.hardware.media.c2-mediatek",
+    defaults: ["gold_codec2_service_defaults"],
+    srcs: ["mediatek.cpp"],
+    init_rc: ["android.hardware.media.c2-mediatek.rc"],
+    vintf_fragments: ["manifest_media_c2_default.xml"],
+    shared_libs: [
+        "libavservices_minijail",
+        "//vendor/xiaomi/gold:libcodec2_mtk_c2store",
+        "//vendor/xiaomi/gold:libcodec2_mtk_vdec",
+        "//vendor/xiaomi/gold:libcodec2_mtk_venc",
+    ],
+}

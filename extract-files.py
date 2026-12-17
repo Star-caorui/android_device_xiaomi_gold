@@ -27,8 +27,8 @@ namespace_imports = [
     'hardware/xiaomi',
 ]
 
-# The codec service and MediaTek's codec libraries are Android 15 binaries. Classes in the
-# Codec2 support libraries changed size in Android 16, so these keep the stock copies of
+# Dolby's codec service is an Android 15 binary. Classes in the Codec2 support libraries
+# changed size in Android 16, so it and Dolby's codec libraries keep the stock copies of
 # those libraries, which proprietary-files.txt installs as <name>-v35.so.
 codec2_stock_libs = (
     'libcodec2',
@@ -216,14 +216,7 @@ blob_fixups: blob_fixups_user_type = {
             b'xiaomi.sensor.pickup\x00\x00',
         ),
 
-    ('vendor/bin/hw/android.hardware.media.c2-mediatek',
-     'vendor/lib64/libcodec2_mtk_c2store.so',
-     'vendor/lib64/libcodec2_vpp_fa_plugin.so',
-     'vendor/lib64/libcodec2_vpp_mi_plugin.so',
-     'vendor/lib64/libcodec2_vpp_qt_plugin.so',
-     'vendor/lib64/libcodec2_vpp_rs_plugin.so',
-     'vendor/lib64/vpp_hdrmeta_handler_plugin.so',
-     'vendor/bin/hw/vendor.dolby.media.c2-default-service-dax',
+    ('vendor/bin/hw/vendor.dolby.media.c2-default-service-dax',
      'vendor/lib64/libcodec2_soft_ac4dec.so',
      'vendor/lib64/libcodec2_soft_ddpdec.so',
      'vendor/lib64/libcodec2_store_dolby.so',
@@ -232,7 +225,7 @@ blob_fixups: blob_fixups_user_type = {
     # MediaTek's libformatter is installed as libformatter_mtk, because the platform now has
     # a library called libformatter of its own.
     ('vendor/lib64/libcodec2_mtk_vdec.so',
-     'vendor/lib64/libcodec2_mtk_venc.so'): codec2_fixup()
+     'vendor/lib64/libcodec2_mtk_venc.so'): blob_fixup()
         .replace_needed('libformatter.so', 'libformatter_mtk.so'),
 
     # The crash handler runs inside the codec service and needs these two system calls.
