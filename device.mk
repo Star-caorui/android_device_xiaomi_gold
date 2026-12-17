@@ -204,7 +204,8 @@ PRODUCT_COPY_FILES += \
 
 # Dolby
 PRODUCT_PACKAGES += \
-    XiaomiDolby
+    XiaomiDolby \
+    vendor.dolby.media.c2-default-service-dax
 
 # Hotword enrollment
 PRODUCT_COPY_FILES += \

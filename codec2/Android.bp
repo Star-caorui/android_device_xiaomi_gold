@@ -36,3 +36,14 @@ cc_binary {
         "//vendor/xiaomi/gold:libcodec2_mtk_venc",
     ],
 }
+
+cc_binary {
+    name: "vendor.dolby.media.c2-default-service-dax",
+    defaults: ["gold_codec2_service_defaults"],
+    srcs: ["dolby.cpp"],
+    init_rc: ["vendor.dolby.media.c2-default-service-dax.rc"],
+    vintf_fragments: ["vendor.dolby.media.c2-default-service-dax.xml"],
+    shared_libs: [
+        "//vendor/xiaomi/gold:libcodec2_store_dolby",
+    ],
+}
