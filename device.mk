@@ -226,6 +226,8 @@ $(call soong_config_set,lineage_health,charging_control_charging_path,/sys/class
 
 # Init
 PRODUCT_PACKAGES += \
+    fstab.enableswap \
+    init.cgroup.rc \
     init.mt6833.rc \
     init.project.rc \
     init.project.recovery.rc \
