@@ -1,35 +1,12 @@
 # All blobs are from V3.0.5.0.VNQMIXM
 
 # Audio
-vendor/bin/hw/android.hardware.audio.service-aidl.mediatek
-vendor/etc/init/android.hardware.audio.service-aidl.mediatek.rc
-vendor/etc/vintf/manifest/android.hardware.audio.effect.service-aidl.xml
-vendor/etc/vintf/manifest/android.hardware.audio.service-aidl.xml:vendor/etc/vintf/manifest/android.hardware.audio.service-aidl.mediatek.xml
-vendor/etc/vintf/manifest/bluetooth_audio.xml:vendor/etc/vintf/manifest/bluetooth_audio_mtk.xml
-vendor/lib64/android.hardware.audio.core-impl-mediatek.so
-vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so
-vendor/lib64/hw/android.hardware.audio.effect.aidl-impl-mediatek.so
-vendor/lib64/hw/android.hardware.soundtrigger3-impl.so
 vendor/lib64/hw/sound_trigger.primary.default.so
-vendor/lib64/hw/vendor.mediatek.hardware.audio-impl.so
-vendor/lib64/libaudio_aidl_conversion_common_ndk.so:vendor/lib64/libaudio_aidl_conversion_common_ndk_prebuilt.so;DISABLE_DEPS;FIX_SONAME
-vendor/lib64/libaudiopolicyconfigxml_mtk_vendor.so
 vendor/lib64/libvow_ap_test_aa.so
 vendor/lib64/libvow_ap_test_dd.so
 vendor/lib64/libvow_ap_test_ha.so
 vendor/lib64/libvow_ap_test_hh.so
 vendor/lib64/libvow_ap_test_nn.so
-vendor/lib64/libvow_ap_test_trip_aa.so
-vendor/lib64/libvow_ap_test_trip_dd.so
-vendor/lib64/libvow_ap_test_trip_ha.so
-vendor/lib64/libvow_ap_test_trip_hh.so
-vendor/lib64/libvow_ap_test_trip_nn.so
-vendor/lib64/libvow_ap_test_vaca_aa.so
-vendor/lib64/libvow_ap_test_vaca_dd.so
-vendor/lib64/libvow_ap_test_vaca_ha.so
-vendor/lib64/libvow_ap_test_vaca_hh.so
-vendor/lib64/libvow_ap_test_vaca_nn.so
-vendor/lib64/libvow_comp_test.so
 vendor/firmware/aw87xxx_acf.bin
 vendor/firmware/awinic_params.bin
 vendor/firmware/awinic_sinwave_params.bin
@@ -64,7 +41,6 @@ vendor/lib64/librt_extamp_intf.so
 vendor/lib64/libspeech_enh_lib.so;FIX_SONAME
 vendor/lib64/libspeechparser_vendor.so
 vendor/lib64/libxlog.so
-vendor/lib64/libmisight.so
 vendor/etc/misound_res.bin
 vendor/etc/misound_res_headphone.bin
 vendor/etc/misound_res_spk.bin
@@ -88,8 +64,6 @@ vendor/etc/audio_param/CRSVolUI_AudioParam.xml
 vendor/etc/audio_param/CRSVolUI_ParamUnitDesc.xml
 vendor/etc/audio_param/CRSVol_AudioParam.xml
 vendor/etc/audio_param/CRSVol_ParamUnitDesc.xml
-vendor/etc/audio_param/Codec_AudioParam.xml
-vendor/etc/audio_param/Codec_ParamUnitDesc.xml
 vendor/etc/audio_param/HpImpedance_AudioParam.xml
 vendor/etc/audio_param/HpImpedance_ParamUnitDesc.xml
 vendor/etc/audio_param/MicInfo_AudioParam.xml
@@ -109,14 +83,10 @@ vendor/etc/audio_param/PlaybackVolUI_ParamUnitDesc.xml
 vendor/etc/audio_param/Playback_AudioParam.xml
 vendor/etc/audio_param/Playback_ParamTreeView.xml
 vendor/etc/audio_param/Playback_ParamUnitDesc.xml
-vendor/etc/audio_param/Power_AudioParam.xml
-vendor/etc/audio_param/Power_ParamUnitDesc.xml
 vendor/etc/audio_param/RecordDMNR_AudioParam.xml
 vendor/etc/audio_param/RecordDMNR_ParamUnitDesc.xml
 vendor/etc/audio_param/RecordFIR_AudioParam.xml
 vendor/etc/audio_param/RecordFIR_ParamUnitDesc.xml
-vendor/etc/audio_param/RecordGainBoost_AudioParam.xml
-vendor/etc/audio_param/RecordGainBoost_ParamUnitDesc.xml
 vendor/etc/audio_param/RecordUI_AudioParam.xml
 vendor/etc/audio_param/RecordUI_ParamUnitDesc.xml
 vendor/etc/audio_param/RecordVolUI_AudioParam.xml
@@ -134,14 +104,10 @@ vendor/etc/audio_param/SmartPa_AudioParam.xml
 vendor/etc/audio_param/SmartPa_ParamUnitDesc.xml
 vendor/etc/audio_param/SoundEnhancement_AudioParam.xml
 vendor/etc/audio_param/SoundEnhancement_ParamUnitDesc.xml
-vendor/etc/audio_param/SpeechAcousticShock_AudioParam.xml
-vendor/etc/audio_param/SpeechAcousticShock_ParamUnitDesc.xml
 vendor/etc/audio_param/SpeechDMNR_AudioParam.xml
 vendor/etc/audio_param/SpeechDMNR_ParamUnitDesc.xml
 vendor/etc/audio_param/SpeechEchoRef_AudioParam.xml
 vendor/etc/audio_param/SpeechEchoRef_ParamUnitDesc.xml
-vendor/etc/audio_param/SpeechGainBoost_AudioParam.xml
-vendor/etc/audio_param/SpeechGainBoost_ParamUnitDesc.xml
 vendor/etc/audio_param/SpeechGeneral_AudioParam.xml
 vendor/etc/audio_param/SpeechGeneral_ParamUnitDesc.xml
 vendor/etc/audio_param/SpeechMagiClarity_AudioParam.xml
@@ -180,8 +146,6 @@ vendor/etc/audio_param/VoIP_ParamTreeView.xml
 vendor/etc/audio_param/VoIP_ParamUnitDesc.xml
 vendor/etc/audio_param/VoIPv2DMNR_AudioParam.xml
 vendor/etc/audio_param/VoIPv2DMNR_ParamUnitDesc.xml
-vendor/etc/audio_param/VoIPv2GainBoost_AudioParam.xml
-vendor/etc/audio_param/VoIPv2GainBoost_ParamUnitDesc.xml
 vendor/etc/audio_param/VoIPv2General_AudioParam.xml
 vendor/etc/audio_param/VoIPv2General_ParamUnitDesc.xml
 vendor/etc/audio_param/VoIPv2UI_AudioParam.xml
@@ -189,10 +153,6 @@ vendor/etc/audio_param/VoIPv2UI_ParamUnitDesc.xml
 vendor/etc/audio_param/VoIPv2_AudioParam.xml
 vendor/etc/audio_param/VoIPv2_ParamTreeView.xml
 vendor/etc/audio_param/VoIPv2_ParamUnitDesc.xml
-vendor/etc/audio_param/VoWCommonSetting_AudioParam.xml
-vendor/etc/audio_param/VoWCommonSetting_ParamUnitDesc.xml
-vendor/etc/audio_param/VoWCompatibilityCode_AudioParam.xml
-vendor/etc/audio_param/VoWCompatibilityCode_ParamUnitDesc.xml
 vendor/etc/audio_param/VoWDspAec_AudioParam.xml
 vendor/etc/audio_param/VoWDspAec_ParamUnitDesc.xml
 vendor/etc/audio_param/VoWEngineFeature_AudioParam.xml
@@ -217,8 +177,6 @@ vendor/etc/audio_param_ce/CRSVolUI_AudioParam.xml
 vendor/etc/audio_param_ce/CRSVolUI_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/CRSVol_AudioParam.xml
 vendor/etc/audio_param_ce/CRSVol_ParamUnitDesc.xml
-vendor/etc/audio_param_ce/Codec_AudioParam.xml
-vendor/etc/audio_param_ce/Codec_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/HpImpedance_AudioParam.xml
 vendor/etc/audio_param_ce/HpImpedance_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/MicInfo_AudioParam.xml
@@ -238,14 +196,10 @@ vendor/etc/audio_param_ce/PlaybackVolUI_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/Playback_AudioParam.xml
 vendor/etc/audio_param_ce/Playback_ParamTreeView.xml
 vendor/etc/audio_param_ce/Playback_ParamUnitDesc.xml
-vendor/etc/audio_param_ce/Power_AudioParam.xml
-vendor/etc/audio_param_ce/Power_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/RecordDMNR_AudioParam.xml
 vendor/etc/audio_param_ce/RecordDMNR_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/RecordFIR_AudioParam.xml
 vendor/etc/audio_param_ce/RecordFIR_ParamUnitDesc.xml
-vendor/etc/audio_param_ce/RecordGainBoost_AudioParam.xml
-vendor/etc/audio_param_ce/RecordGainBoost_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/RecordUI_AudioParam.xml
 vendor/etc/audio_param_ce/RecordUI_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/RecordVolUI_AudioParam.xml
@@ -263,14 +217,10 @@ vendor/etc/audio_param_ce/SmartPa_AudioParam.xml
 vendor/etc/audio_param_ce/SmartPa_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/SoundEnhancement_AudioParam.xml
 vendor/etc/audio_param_ce/SoundEnhancement_ParamUnitDesc.xml
-vendor/etc/audio_param_ce/SpeechAcousticShock_AudioParam.xml
-vendor/etc/audio_param_ce/SpeechAcousticShock_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/SpeechDMNR_AudioParam.xml
 vendor/etc/audio_param_ce/SpeechDMNR_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/SpeechEchoRef_AudioParam.xml
 vendor/etc/audio_param_ce/SpeechEchoRef_ParamUnitDesc.xml
-vendor/etc/audio_param_ce/SpeechGainBoost_AudioParam.xml
-vendor/etc/audio_param_ce/SpeechGainBoost_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/SpeechGeneral_AudioParam.xml
 vendor/etc/audio_param_ce/SpeechGeneral_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/SpeechMagiClarity_AudioParam.xml
@@ -309,8 +259,6 @@ vendor/etc/audio_param_ce/VoIP_ParamTreeView.xml
 vendor/etc/audio_param_ce/VoIP_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/VoIPv2DMNR_AudioParam.xml
 vendor/etc/audio_param_ce/VoIPv2DMNR_ParamUnitDesc.xml
-vendor/etc/audio_param_ce/VoIPv2GainBoost_AudioParam.xml
-vendor/etc/audio_param_ce/VoIPv2GainBoost_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/VoIPv2General_AudioParam.xml
 vendor/etc/audio_param_ce/VoIPv2General_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/VoIPv2UI_AudioParam.xml
@@ -318,10 +266,6 @@ vendor/etc/audio_param_ce/VoIPv2UI_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/VoIPv2_AudioParam.xml
 vendor/etc/audio_param_ce/VoIPv2_ParamTreeView.xml
 vendor/etc/audio_param_ce/VoIPv2_ParamUnitDesc.xml
-vendor/etc/audio_param_ce/VoWCommonSetting_AudioParam.xml
-vendor/etc/audio_param_ce/VoWCommonSetting_ParamUnitDesc.xml
-vendor/etc/audio_param_ce/VoWCompatibilityCode_AudioParam.xml
-vendor/etc/audio_param_ce/VoWCompatibilityCode_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/VoWDspAec_AudioParam.xml
 vendor/etc/audio_param_ce/VoWDspAec_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/VoWEngineFeature_AudioParam.xml
@@ -338,12 +282,8 @@ vendor/etc/audio_param_ce/VolumeGainMap_AudioParam.xml
 vendor/etc/audio_param_ce/VolumeGainMap_ParamUnitDesc.xml
 vendor/etc/audio_param_ce/Volume_AudioParam.xml
 vendor/etc/audio_param_ce/Volume_ParamUnitDesc.xml
-vendor/etc/aidl/le_audio/aidl_audio_set_configurations.json
-vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.json
-vendor/etc/le_audio_codec_capabilities.xml
 
 # Bluetooth (Driver)
-vendor/lib64/libbluetooth_audio_session_aidl_mtk.so
 vendor/lib64/libbluetooth_mtk.so
 vendor/lib64/libbt-vendor.so
 
@@ -359,10 +299,6 @@ vendor/bin/lib3a.ccu.dm
 vendor/bin/lib3a.ccu.pm
 vendor/firmware/lib3a.ccu
 vendor/lib64/hw/android.hardware.camera.provider@2.6-impl-mediatek.so
-vendor/lib64/hw/vendor.mediatek.hardware.camera.atms_aidl@1.0-impl.so
-vendor/lib64/hw/vendor.mediatek.hardware.camera.bgservice_aidl@1.0-impl.so
-vendor/lib64/hw/vendor.mediatek.hardware.camera.isphal_aidl@1.0-impl.so
-vendor/lib64/hw/vendor.mediatek.hardware.camera.postproc_aidl@1.0-impl.so
 vendor/lib64/lib3a.ae.core.so
 vendor/lib64/lib3a.ae.so
 vendor/lib64/lib3a.af.core.so
@@ -386,7 +322,6 @@ vendor/lib64/lib3a.sensors.color.so;DISABLE_CHECKELF
 vendor/lib64/lib3a.sensors.flicker.so;DISABLE_CHECKELF
 vendor/lib64/libaaa_ltm.so
 vendor/lib64/libaaa_ltmx.so
-vendor/lib64/libMiVideoFilter.so
 vendor/lib64/libJpgEncPipe.so
 vendor/lib64/libSQLiteModule_VER_ALL.so
 vendor/lib64/libSonyIMX230PdafLibrary.so
@@ -423,7 +358,6 @@ vendor/lib64/libcam.hal3a.v3.ai3a.so
 vendor/lib64/libcam.hal3a.v3.awb.so
 vendor/lib64/libcam.hal3a.v3.fsmgr.so
 vendor/lib64/libcam.hal3a.v3.lscMgr.so
-vendor/lib64/libcam.halsensor.hwintegration_mt6833.so
 vendor/lib64/libcam.hal3a.v3.lsctbl.50.so
 vendor/lib64/libcam.hal3a.v3.nvram.50.so
 vendor/lib64/libcam.hal3a.v3.platform.so
@@ -444,7 +378,6 @@ vendor/lib64/libcam.iopipe.so
 vendor/lib64/libcam.pdtblgen.so
 vendor/lib64/libcam.utils.sensorprovider.so;DISABLE_CHECKELF
 vendor/lib64/libcam.vhdr.so
-vendor/lib64/libchromanr.so
 vendor/lib64/libcamalgo.3dnr.so
 vendor/lib64/libcamalgo.dngop.so
 vendor/lib64/libcamalgo.eis.so
@@ -1323,12 +1256,6 @@ vendor/lib64/libCamera_sc202pcssunnymacromipiraw_Scene_Preview_4k.so
 vendor/lib64/libCamera_sc202pcssunnymacromipiraw_Scene_Preview_ZSD_Flash.so
 vendor/lib64/libCamera_sc202pcssunnymacromipiraw_Video_1080.so
 vendor/lib64/libCamera_sc202pcssunnymacromipiraw_Video_4k.so
-vendor/lib64/libmtkcam.debugwrapper.so
-vendor/lib64/libmtkcam_hal_aidl_common.so
-vendor/lib64/libmtkcam_hal_aidl_device.so
-vendor/lib64/libmtkcam_hal_aidl_provider.so
-vendor/lib64/libmtkcam_hal_aidl_utils.so
-vendor/lib64/libmtkisp_metadata_v3.so
 vendor/lib64/gc16b3_aac_front_mipi_raw_IdxMgr.so
 vendor/lib64/gc16b3_aac_front_mipi_raw_cn_IdxMgr.so
 vendor/lib64/gc16b3_sunny_front_mipi_raw_IdxMgr.so
@@ -1380,10 +1307,6 @@ vendor/lib64/sc202pcs_sunny_macro_mipi_raw_tuning.so
 vendor/lib64/vendor.mediatek.hardware.camera.frhandler@1.0.so
 vendor/lib64/vendor.mediatek.hardware.camera.postproc@1.0.so
 vendor/lib64/vendor.mediatek.hardware.camera.security@1.0.so
-vendor/lib64/vendor.mediatek.hardware.camera.atms-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.camera.bgservice-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.camera.isphal-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.camera.postproc-V1-ndk.so
 vendor/bin/lib3a.ccu.ddr
 vendor/lib64/libimgsensorca.so
 vendor/lib64/libispcameraca.so
@@ -1628,7 +1551,6 @@ vendor/firmware/soc2_2_ram_mcu_1a_1_hdr.bin
 vendor/firmware/soc2_2_ram_mcu_1_1_hdr.bin
 
 # DRM (Widevine)
-vendor/apex/com.google.android.widevine.nonupdatable.apex
 vendor/lib64/liboemcrypto.so
 vendor/lib64/libwvkeybox.so
 vendor/lib64/libwvkeyboxext.so
@@ -1661,9 +1583,6 @@ vendor/etc/fstab.enableswap
 vendor/etc/init/hw/init.cgroup.rc
 
 # Gatekeeper
-vendor/bin/hw/android.hardware.gatekeeper-service.mitee
-vendor/etc/init/android.hardware.gatekeeper-service.mitee.rc
-vendor/etc/vintf/manifest/android.hardware.gatekeeper-service.mitee.xml
 
 # GNSS
 vendor/bin/hw/android.hardware.gnss-service.mediatek
@@ -1672,22 +1591,15 @@ vendor/bin/mtk_agpsd
 vendor/etc/init/android.hardware.gnss-service.mediatek.rc
 vendor/etc/init/mtk_agpsd_p.rc
 vendor/etc/vintf/manifest/gnss-default.xml:vendor/etc/vintf/manifest/gnss-aosp-mtk.xml
-vendor/etc/vintf/manifest/gnss-mtk.xml
 vendor/lib64/hw/android.hardware.gnss-impl-mediatek.so
-vendor/lib64/hw/vendor.mediatek.hardware.gnss-impl.so
 vendor/lib64/hw/gps.default.so
 vendor/lib64/libDR.so
 vendor/lib64/libmnl.so:vendor/lib64/libmnl_mtk.so;FIX_SONAME
-vendor/lib64/vendor.mediatek.hardware.gnss-V2-ndk.so
-vendor/lib64/vendor.mediatek.hardware.lbs-V1-ndk.so
 
 # GNSS (Configs)
 vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_Mexico.xml
 vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_US.xml
-vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_CBN.xml
-vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_CMCC.xml
 vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_CT.xml
-vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_CU.xml
 vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Claro_Columbia.xml
 vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Claro_Peru.xml
 vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Entel_Peru.xml
@@ -1703,8 +1615,6 @@ vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Verizon_Wireless.xml
 vendor/etc/gnss/agps_profiles_conf2.xml
 vendor/etc/MNL_Config.xml
 vendor/etc/slp_conf
-vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_DoCoMo.xml
-vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Rakuten.xml
 vendor/etc/mpe.conf
 vendor/etc/security/cacerts_supl/111e6273.0
 vendor/etc/security/cacerts_supl/3ad48a91.0
@@ -1715,23 +1625,9 @@ vendor/etc/security/cacerts_supl/cec771d5.0
 vendor/etc/security/cacerts_supl/f336e3d1.0
 
 # Graphics
-vendor/bin/hw/android.hardware.graphics.allocator-V2-service-mediatek
-vendor/bin/hw/android.hardware.graphics.composer@3.3-service
-vendor/etc/gralloc/cam.xml
-vendor/etc/gralloc/dpu.xml
-vendor/etc/gralloc/dpu_aeu.xml
-vendor/etc/gralloc/gpu.xml
-vendor/etc/gralloc/vpu.xml
-vendor/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc
-vendor/etc/init/android.hardware.graphics.composer@3.3-service.rc
-vendor/etc/init/display.rc
-vendor/etc/mali_platform.config
-vendor/etc/vintf/manifest/manifest_allocator.xml
 vendor/etc/vintf/manifest/manifest_hwcomposer.xml
-vendor/etc/vintf/manifest/mapper.mediatek.xml
 vendor/lib/libged.so
 vendor/lib/libgralloc_extra.so
-vendor/lib/mt6833/libmml.so:vendor/lib/libmml.so
 vendor/lib/egl/libGLES_mali.so
 vendor/lib/egl/libGLES_meow.so
 vendor/lib/egl/libMEOW_data.so
@@ -1744,12 +1640,7 @@ vendor/lib64/egl/libMEOW_data.so
 vendor/lib64/egl/libMEOW_gift.so
 vendor/lib64/egl/libMEOW_qt.so
 vendor/lib64/egl/libMEOW_trace.so
-vendor/lib/arm.graphics-V5-ndk.so
-vendor/lib64/arm.graphics-V5-ndk.so
-vendor/lib64/hw/android.hardware.graphics.allocator-V2-mediatek.so
 vendor/lib64/hw/hwcomposer.mt6833.so
-vendor/lib/hw/mapper.mediatek.so
-vendor/lib64/hw/mapper.mediatek.so
 vendor/lib/hw/vulkan.mali.so
 vendor/lib64/hw/vulkan.mali.so
 vendor/lib/mt6833/libaiselector.so:vendor/lib/libaiselector.so
@@ -1762,10 +1653,8 @@ vendor/lib64/mt6833/libdpframework.so:vendor/lib64/libdpframework.so
 vendor/lib64/libDefaultFpsActor.so
 vendor/lib64/libFrameRecord.so
 vendor/lib64/libNoFpsActor.so
-vendor/lib/libaal_sec.so
 vendor/lib64/libaal_cust.so
 vendor/lib64/libaal_key.so
-vendor/lib64/libaal_sec.so
 vendor/lib64/libaalservice.so
 vendor/lib64/libappgamepq.so
 vendor/lib64/libcomposer_ext.so
@@ -1783,9 +1672,7 @@ vendor/lib64/libhdrvideo.so
 vendor/lib64/libmml.so
 vendor/lib64/libOpenCL.so
 vendor/lib64/libscltm.so
-vendor/lib64/libsilkybrightnesscore.so
 vendor/lib/libOpenCL.so
-vendor/lib64/vendor.mediatek.hardware.composer_ext-V1-ndk.so
 vendor/lib64/vendor.mediatek.hardware.composer_ext@1.0.so
 
 # Kernel modules
@@ -1793,37 +1680,15 @@ vendor/bin/init.insmod.sh
 vendor/etc/init.insmod.mt6833.cfg
 
 # Keymint
-vendor/lib64/android.hardware.security.keymint-V3-ndk.so:vendor/lib64/android.hardware.security.keymint-V3-ndk-prebuilt.so;FIX_SONAME
-vendor/bin/hw/android.hardware.security.keymint@3.0-service.mitee
-vendor/etc/init/android.hardware.security.keymint.mitee@3.0-service.rc
 vendor/etc/permissions/android.hardware.hardware_keystore.xml:vendor/etc/permissions/android.hardware.hardware_keystore.mitee.xml
 vendor/etc/vintf/manifest/android.hardware.security.keymint-service.mitee.xml
 vendor/etc/vintf/manifest/android.hardware.security.secureclock-service.mitee.xml
 vendor/etc/vintf/manifest/android.hardware.security.sharedsecret-service.mitee.xml
 
 # Picture Quality
-vendor/bin/hw/vendor.mediatek.hardware.pq_aidl-service
-vendor/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc
-vendor/etc/pq_flag.xml
-vendor/lib/libpq_sec.so
-vendor/lib/libpqhdrmetaparser.so
-vendor/lib/libpqsharememory.so
-vendor/lib/libpqtuning.so
-vendor/lib/libsdrparser.so
-vendor/lib/vendor.mediatek.hardware.pq_aidl-V2-ndk.so
 vendor/lib64/libpq_cust_base.so
-vendor/lib64/libpq_sec.so
 vendor/lib64/libpqframework.so
-vendor/lib64/libpqhdrmetaparser.so
 vendor/lib64/libpqparamparser.so
-vendor/lib64/libpqsharememory.so
-vendor/lib64/libpqtuning.so
-vendor/lib64/libpqxmlparser.so
-vendor/lib64/libsdrparser.so
-vendor/lib64/hw/vendor.mediatek.hardware.pq_aidl-impl.so
-vendor/lib64/vendor.mediatek.hardware.pq_aidl-V2-ndk.so
-vendor/lib64/vendor.mediatek.hardware.pq_aidl-V4-ndk.so
-vendor/lib64/vendor.mediatek.hardware.pq_aidl-V7-ndk.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.0.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.1.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.10.so
@@ -1838,18 +1703,10 @@ vendor/lib64/vendor.mediatek.hardware.pq@2.8.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.9.so
 vendor/lib64/libgamehdr.so
 vendor/lib64/librgbwlightsensor.so
-vendor/lib64/mt6833/libdre.so:vendor/lib64/libdre.so
-vendor/lib64/libpcdbi.so
-vendor/lib64/libpcdmr.so
 vendor/lib/libaal_key.so
 vendor/lib/libappgamepq.so
-vendor/lib/mt6833/libdre.so:vendor/lib/libdre.so
 vendor/lib/libgamehdr.so
-vendor/lib/mt6833/libhdrvideo.so:vendor/lib/libhdrvideo.so
-vendor/lib/libpcdbi.so
-vendor/lib/libpcdmr.so
 vendor/lib/libpq_cust_base.so
-vendor/lib/mt6833/libscltm.so:vendor/lib/libscltm.so
 
 # Media
 vendor/bin/v3avpud
@@ -1877,22 +1734,13 @@ vendor/lib/libAVCSecureVencCA.so
 vendor/lib/libmtcloader.so
 
 # Media (Codec2)
-vendor/bin/hw/android.hardware.media.c2-mediatek-64b:vendor/bin/hw/android.hardware.media.c2-mediatek;TRYSRCFIRST
-vendor/etc/init/android.hardware.media.c2-mediatek.rc
 vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-extended-seccomp-policy
 vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy
-vendor/etc/vintf/manifest/manifest_media_c2_default.xml
-vendor/lib64/libcodec2_fsr.so
 vendor/lib64/libcodec2_mtk_vdec.so
 vendor/lib64/libcodec2_mtk_venc.so
 vendor/lib64/libcodec2_mtk_c2store.so
-vendor/lib64/libcodec2_vpp_fa_plugin.so
-vendor/lib64/libcodec2_vpp_mi_plugin.so
 vendor/lib64/libcodec2_vpp_qt_plugin.so
 vendor/lib64/libcodec2_vpp_rs_plugin.so
-vendor/lib64/libcodec2.so:vendor/lib64/libcodec2-v35.so;FIX_SONAME
-vendor/lib64/libcodec2_aidl.so:vendor/lib64/libcodec2_aidl-v35.so;FIX_SONAME
-vendor/lib64/libcodec2_hal_common.so:vendor/lib64/libcodec2_hal_common-v35.so;FIX_SONAME
 vendor/lib64/libcodec2_hidl@1.0.so:vendor/lib64/libcodec2_hidl@1.0-v35.so;FIX_SONAME
 vendor/lib64/libcodec2_hidl@1.1.so:vendor/lib64/libcodec2_hidl@1.1-v35.so;FIX_SONAME
 vendor/lib64/libcodec2_hidl@1.2.so:vendor/lib64/libcodec2_hidl@1.2-v35.so;FIX_SONAME
@@ -1900,17 +1748,10 @@ vendor/lib64/libcodec2_hidl_plugin.so:vendor/lib64/libcodec2_hidl_plugin-v35.so;
 vendor/lib64/libcodec2_soft_common.so:vendor/lib64/libcodec2_soft_common-v35.so;FIX_SONAME
 vendor/lib64/libcodec2_vndk.so:vendor/lib64/libcodec2_vndk-v35.so;FIX_SONAME
 vendor/lib64/libsfplugin_ccodec_utils.so:vendor/lib64/libsfplugin_ccodec_utils-v35.so;FIX_SONAME
-vendor/lib64/libstagefright_aidl_bufferpool2.so:vendor/lib64/libstagefright_aidl_bufferpool2-v35.so;FIX_SONAME
 vendor/lib64/libstagefright_bufferpool@2.0.1.so:vendor/lib64/libstagefright_bufferpool@2.0.1-v35.so;FIX_SONAME
-vendor/lib64/libstagefright_bufferqueue_helper.so:vendor/lib64/libstagefright_bufferqueue_helper-v35.so;FIX_SONAME
-vendor/lib64/libstagefright_foundation.so:vendor/lib64/libstagefright_foundation-v35.so;FIX_SONAME
 vendor/lib64/libformatter.so:vendor/lib64/libformatter_mtk.so;FIX_SONAME
-vendor/lib64/libmvpu_wrapper.so
-vendor/lib64/libswtcc.so
-vendor/lib64/vpp_hdrmeta_handler_plugin.so
 
 # NFC / Secure Element
-vendor/bin/hw/android.hardware.nfc-service-st
 vendor/bin/hw/android.hardware.secure_element@1.2-service-mediatek
 vendor/etc/libnfc-hal-st.conf
 vendor/etc/libnfc-nci.conf
@@ -1941,37 +1782,20 @@ odm/etc/vintf/manifest_iron_p_gl.xml
 vendor/lib64/libmtkspparser.so
 
 # MMAgent
-vendor/lib/vendor.mediatek.hardware.mmagent-V1-ndk.so
 vendor/lib64/libmmagent.so
-vendor/lib64/vendor.mediatek.hardware.mmagent-V1-ndk.so
 vendor/lib64/vendor.mediatek.hardware.mmagent@1.0.so
 vendor/lib64/vendor.mediatek.hardware.mmagent@1.1.so
 
 # MMS
-vendor/bin/hw/vendor.mediatek.hardware.mms-service
-vendor/etc/init/vendor.mediatek.hardware.mms-service.rc
-vendor/lib/vendor.mediatek.hardware.mms-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mms-V1-ndk.so
 
 # NetD Agent
 vendor/bin/netdagent
 vendor/etc/init/netdagent.rc
-vendor/etc/vintf/manifest/CommandService.xml
 vendor/lib64/libforkexecwrap.so
 vendor/lib64/libifcutils_mtk.so
-vendor/lib64/vendor.mediatek.hardware.netdagent-V1-ndk.so
 
 # Neural Networks
-vendor/bin/hw/android.hardware.neuralnetworks-shim-service-mtk-legacy
 vendor/etc/armnn_app.config
-vendor/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc
-vendor/etc/nnapi_powerhal.json
-vendor/etc/vintf/manifest/android.hardware.neuralnetworks-shim-service-mtk.xml
-vendor/etc/vintf/manifest/manifest_apuware_utils_aidl.xml
-vendor/lib64/APUWareUtilsAidlServer.so
-vendor/lib64/libneuralnetworks_sl_driver_mtk_legacy_prebuilt.so;DISABLE_CHECKELF
-vendor/lib64/libnputils.so
-vendor/lib64/vendor.mediatek.hardware.apuware.utils-V1-ndk.so
 vendor/lib64/mt6833/libnir_neon_driver.so:vendor/lib64/libnir_neon_driver.so
 vendor/lib64/libapu_mdw.so
 vendor/lib64/libarmnn_ndk.mtk.vndk.so
@@ -1980,7 +1804,6 @@ vendor/lib64/libcmdl.so
 vendor/lib64/libcmdl_ndk.mtk.vndk.so
 vendor/lib64/libneuron_runtime.6.so
 vendor/lib64/libnir_neon_driver_ndk.mtk.vndk.so;FIX_SONAME
-vendor/lib64/mt6833/libneuron_adapter_mgvi.so:vendor/lib64/libneuron_adapter_mgvi.so;DISABLE_CHECKELF
 
 # NVRAM
 vendor/bin/nvram_daemon
@@ -1992,28 +1815,11 @@ vendor/lib64/libnvram.so
 vendor/lib64/libnvram_sec.so
 
 # Dolby
-vendor/bin/hw/vendor.dolby.dms.service
-vendor/bin/hw/vendor.dolby.media.c2-default-service-dax
 vendor/etc/dolby/dax-default.xml
-vendor/etc/dolby/dax-default-spatializer.xml
-vendor/etc/init/dms-service.rc
-vendor/etc/init/vendor.dolby.media.c2-default-service-dax.rc
 vendor/etc/media_codecs_dolby_audio.xml
-vendor/etc/vintf/manifest/dms-service.xml
-vendor/etc/vintf/manifest/vendor.dolby.media.c2-default-service-dax.xml
-vendor/lib64/libcodec2_soft_ac4dec.so
-vendor/lib64/libcodec2_soft_ddpdec.so
-vendor/lib64/libcodec2_store_dolby.so
 vendor/lib64/libdapparamstorage.so
 vendor/lib64/libdeccfg.so
 vendor/lib64/libdlbdsservice.so
-vendor/lib64/libdlbpreg.so
-vendor/lib64/libdmshal.so
-vendor/lib64/libspatializerparamstorage.so
-vendor/lib64/soundfx/libdlbvolaidl.so
-vendor/lib64/soundfx/libswdapaidl.so
-vendor/lib64/soundfx/libswspatializeraidl.so
-vendor/lib64/vendor.dolby.dms-V1-ndk.so
 vendor/lib64/vendor.dolby.hardware.dms@2.0.so
 
 # Hotword enrollment
@@ -2023,35 +1829,9 @@ system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml
 system_ext/framework/com.android.hotwordenrollment.common.util.jar
 
 # IMS
-system_ext/bin/vtservice
-system_ext/etc/init/init.vtservice.rc
-system_ext/framework/mediatek-ims-base.jar:system/framework/mediatek-ims-base.jar;BOOT_JAR
-system_ext/framework/mediatek-ims-extension-plugin.jar
-system_ext/framework/mediatek-telephony-base.jar:system/framework/mediatek-telephony-base.jar;BOOT_JAR
-system_ext/lib64/libcomutils.so
-system_ext/lib64/libimsma.so
-system_ext/lib64/libimsma_adapt.so
-system_ext/lib64/libimsma_rtp.so
-system_ext/lib64/libimsma_socketwrapper.so
-system_ext/lib64/libmtk_vt_service.so
-system_ext/lib64/libmtk_vt_wrapper.so
-system_ext/lib64/libsignal.so
-system_ext/lib64/libsink.so:system_ext/lib64/libsink-mtk.so;FIX_SONAME
-system_ext/lib64/libsource.so
-system_ext/lib64/libvcodec_cap.so
-system_ext/lib64/libvcodec_capenc.so
-system_ext/lib64/libvt_avsync.so
-system_ext/lib64/vendor.mediatek.hardware.videotelephony-V1-ndk.so
 system_ext/lib64/vendor.mediatek.hardware.videotelephony@1.0.so
-system_ext/priv-app/ImsService/ImsService.apk
-system_ext/priv-app/MtkGbaService/MtkGbaService.apk
-system_ext/priv-app/MtkTelephonyAssist/MtkTelephonyAssist.apk
-vendor/bin/hw/vtservice_aidl
 vendor/bin/ipsec_mon
-vendor/etc/init/init.vtservice_aidl.rc
 vendor/etc/init/ipsec_mon.rc
-vendor/lib64/hw/vendor.mediatek.hardware.videotelephony-impl.so
-vendor/lib64/vendor.mediatek.hardware.videotelephony-V1-ndk.so;MODULE_SUFFIX=_vendor
 
 # Radio
 vendor/bin/hw/mtkfusionrild
@@ -2091,24 +1871,6 @@ vendor/lib64/libtrm.so
 vendor/lib64/libvia-ril.so
 vendor/lib64/libviamipc-ril.so
 vendor/lib64/libwpfa.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.assist-V2-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.atci-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.cap-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.data-V3-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.dch-V2-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.em-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.ims-V2-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.messaging-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.modem-V3-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.mwi-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.network-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.rcs-V2-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.rsu-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.se-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.sim-V2-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.sim-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.smartratswitch-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.mtkradioex.voice-V1-ndk.so
 vendor/lib64/libcapctrl.so
 
 # Radio (Config)
@@ -2347,7 +2109,6 @@ vendor/etc/mdota/MTK_OPOTA_SBPID_299.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_3.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_301.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_302.mcfopota
-vendor/etc/mdota/MTK_OPOTA_SBPID_303.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_304.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_306.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_307.mcfopota
@@ -2379,7 +2140,6 @@ vendor/etc/mdota/MTK_OPOTA_SBPID_338.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_339.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_340.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_341.mcfopota
-vendor/etc/mdota/MTK_OPOTA_SBPID_343.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_344.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_345.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_347.mcfopota
@@ -2412,28 +2172,15 @@ vendor/etc/mdota/MTK_OPOTA_SBPID_376.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_377.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_378.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_379.mcfopota
-vendor/etc/mdota/MTK_OPOTA_SBPID_380.mcfopota
-vendor/etc/mdota/MTK_OPOTA_SBPID_381.mcfopota
-vendor/etc/mdota/MTK_OPOTA_SBPID_382.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_383.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_386.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_387.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_388.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_389.mcfopota
-vendor/etc/mdota/MTK_OPOTA_SBPID_400.mcfopota
-vendor/etc/mdota/MTK_OPOTA_SBPID_402.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_410.mcfopota
-vendor/etc/mdota/MTK_OPOTA_SBPID_421.mcfopota
-vendor/etc/mdota/MTK_OPOTA_SBPID_424.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_437.mcfopota
-vendor/etc/mdota/MTK_OPOTA_SBPID_438.mcfopota
-vendor/etc/mdota/MTK_OPOTA_SBPID_452.mcfopota
-vendor/etc/mdota/MTK_OPOTA_SBPID_481.mcfopota
-vendor/etc/mdota/MTK_OPOTA_SBPID_487.mcfopota
-vendor/etc/mdota/MTK_OPOTA_SBPID_499.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_5.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_50.mcfopota
-vendor/etc/mdota/MTK_OPOTA_SBPID_509.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_6.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_7.mcfopota
 vendor/etc/mdota/MTK_OPOTA_SBPID_8.mcfopota
@@ -2472,12 +2219,9 @@ vendor/etc/md/cacerts/tls/EntrustRootCertificationAuthorityG2_root.crt
 vendor/etc/md/cacerts/tls/GoDaddyRootCertificateAuthorityG2.crt
 vendor/etc/md/cacerts/tls/GoDaddySecureCertificateAuthorityG2.crt
 vendor/etc/md/cacerts/tls/KPN_BV_PKIoverheid_Organisatie_Server_CA-G3_2019.cer
-vendor/etc/md/cacerts/tls/SectigoPublicServerAuthenticationCAOVR36.crt
-vendor/etc/md/cacerts/tls/SectigoPublicServerAuthenticationRootR46.crt
 vendor/etc/md/cacerts/tls/StaatDerNederlandenEVRootCA.crt
 vendor/etc/md/cacerts/tls/StaatderNederlandenOrganisatieServicesCA-G3.cer
 vendor/etc/md/cacerts/tls/StaatderNederlandenRootCA-G3.cer
-vendor/etc/md/cacerts/tls/USERTrustRSACertificationAuthority.crt
 vendor/etc/md/cacerts/tls/certSIGN_ROOT_CA.crt
 
 # Sensors
@@ -2526,7 +2270,6 @@ vendor/mitee/ta/68bcd09d-4101-4c0a-9552ed0af9ae16b2.ta
 vendor/mitee/ta/7b30b820-a9ea-11e5-b1780002a5d5c51b.ta
 vendor/mitee/ta/86f623f6-a299-4dfd-b560ffd3e5a62c29.ta
 vendor/mitee/ta/88ce8e6b-8646-4092-bb78faf5b55ff4df.ta
-vendor/mitee/ta/8aaaf201-2460-0000-7143fe4f7c823c80.ta
 vendor/mitee/ta/dba51a17-0563-11e7-93b16fa7b0071a51.ta
 vendor/mitee/ta/e5140b33-76fa-4c63-ab18062caab2fb5c.ta
 vendor/mitee/ta/e97c270e-a5c4-4c58-bcd3384a2fa2539e.ta
@@ -2568,3 +2311,48 @@ vendor/firmware/WIFI_RAM_CODE_soc2_2_1_1.bin
 
 # Charging (Mi Turbo)
 vendor/bin/batterysecret
+
+# TNQMIXM (Android 13) HIDL / Vendor additions
+vendor/bin/hw/android.hardware.audio.service.mediatek
+vendor/bin/hw/android.hardware.drm@1.4-service.clearkey
+vendor/bin/hw/android.hardware.drm@1.4-service.widevine
+vendor/bin/hw/android.hardware.ir@1.0-service
+vendor/bin/hw/android.hardware.lights-service.mediatek
+vendor/bin/hw/android.hardware.security.keymint@1.0-service.mitee
+vendor/bin/hw/android.hardware.thermal@2.0-service.mtk
+vendor/bin/hw/vendor.mediatek.hardware.keymaster_attestation@1.1-service
+vendor/bin/hw/vendor.mediatek.hardware.mtkpower@1.0-service
+vendor/etc/init/android.hardware.audio.service.mediatek.rc
+vendor/etc/init/android.hardware.drm@1.4-service.clearkey.rc
+vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc
+vendor/etc/init/android.hardware.ir@1.0-service.rc
+vendor/etc/init/android.hardware.security.keymint-service.mitee.rc
+vendor/etc/init/android.hardware.thermal@2.0-service.mtk.rc
+vendor/etc/init/vendor.mediatek.hardware.keymaster_attestation@1.1-service.rc
+vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-init.rc
+vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-service.rc
+vendor/etc/init/vendor.xiaomi.hardware.mfidoca@1.0-miteeservice.rc
+vendor/etc/init/vendor.xiaomi.hardware.mlipay@1.1-miteeservice.rc
+vendor/etc/init/vendor.xiaomi.hardware.mtdservice@1.3-miteeservice.rc
+vendor/etc/init/vendor.xiaomi.hardware.tidaservice@1.2-miteeservice.rc
+vendor/etc/init/vendor.xiaomi.hardware.vsimapp@1.0-miteeservice.rc
+vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.clearkey.xml
+vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml
+vendor/lib64/hw/android.hardware.audio.effect@6.0-impl.so
+vendor/lib64/hw/android.hardware.audio.effect@7.0-impl.so
+vendor/lib64/hw/android.hardware.audio@6.0-impl-mediatek.so
+vendor/lib64/hw/android.hardware.audio@7.0-impl-mediatek.so
+vendor/lib64/hw/android.hardware.ir@1.0-impl.so
+vendor/lib64/hw/android.hardware.soundtrigger@2.3-impl.so
+vendor/lib64/hw/gatekeeper.mitee.so
+vendor/lib64/hw/vendor.mediatek.hardware.keymaster_attestation@1.1-impl.so
+vendor/lib/hw/android.hardware.audio.effect@6.0-impl.so
+vendor/lib/hw/android.hardware.audio.effect@7.0-impl.so
+vendor/lib/hw/android.hardware.audio@6.0-impl-mediatek.so
+vendor/lib/hw/android.hardware.audio@7.0-impl-mediatek.so
+vendor/lib/hw/android.hardware.ir@1.0-impl.so
+vendor/lib/hw/android.hardware.soundtrigger@2.3-impl.so
+vendor/lib/hw/audio.primary.mt6833.so
+vendor/lib/hw/gatekeeper.mitee.so
+vendor/lib/hw/sound_trigger.primary.default.so
+vendor/lib/hw/vendor.mediatek.hardware.keymaster_attestation@1.1-impl.so

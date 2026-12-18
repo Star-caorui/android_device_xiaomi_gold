@@ -64,7 +64,7 @@ AB_OTA_POSTINSTALL_CONFIG += \
 AB_OTA_POSTINSTALL_CONFIG += \
     RUN_POSTINSTALL_vendor=true \
     POSTINSTALL_PATH_vendor=bin/checkpoint_gc \
-    FILESYSTEM_TYPE_vendor=erofs \
+    FILESYSTEM_TYPE_vendor=ext4 \
     POSTINSTALL_OPTIONAL_vendor=true
 
 # Shipping API level
@@ -77,29 +77,6 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     MtkInCallService
-
-PRODUCT_PACKAGES += \
-    android.hardware.audio.parameter_parser.service
-
-PRODUCT_PACKAGES += \
-    libaecsw \
-    libagc1sw \
-    libagc2sw \
-    libbassboostsw \
-    libbundleaidl \
-    libdownmixaidl \
-    libdynamicsprocessingaidl \
-    libequalizersw \
-    libextensioneffect \
-    libhapticgeneratoraidl \
-    libloudnessenhanceraidl \
-    libnssw \
-    libpreprocessingaidl \
-    libpresetreverbsw \
-    libreverbaidl \
-    libvirtualizersw \
-    libvisualizeraidl \
-    libvolumesw
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.audio.low_latency.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.audio.low_latency.xml \
@@ -134,10 +111,7 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.camera.full.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.full.xml \
     frameworks/native/data/etc/android.hardware.camera.raw.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.raw.xml
 
-# ConsumerIR
-PRODUCT_PACKAGES += \
-    android.hardware.ir-service.lineage
-
+# ConsumerIR (provided by TNQMIXM vendor/bin/hw/android.hardware.ir@1.0-service)
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.consumerir.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.consumerir.xml
 
@@ -147,7 +121,7 @@ PRODUCT_PACKAGES += \
 
 # DRM (Clearkey)
 PRODUCT_PACKAGES += \
-    com.android.hardware.drm.clearkey
+    android.hardware.drm-service.clearkey
 
 # Display
 PRODUCT_COPY_FILES += \
@@ -155,7 +129,7 @@ PRODUCT_COPY_FILES += \
 
 # FastbootD
 PRODUCT_PACKAGES += \
-    android.hardware.fastboot-service.example_recovery
+    android.hardware.fastboot@1.1-impl-mock
 
 # FM radio
 PRODUCT_PACKAGES += \
@@ -189,8 +163,8 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.vulkan.compute-0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.vulkan.compute-0.xml \
     frameworks/native/data/etc/android.hardware.vulkan.level-1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.vulkan.level-1.xml \
     frameworks/native/data/etc/android.hardware.vulkan.version-1_3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.vulkan.version-1_3.xml \
-    frameworks/native/data/etc/android.software.opengles.deqp.level-2024-03-01.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.opengles.deqp.level-2024-03-01.xml \
-    frameworks/native/data/etc/android.software.vulkan.deqp.level-2024-03-01.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.vulkan.deqp.level-2024-03-01.xml
+    frameworks/native/data/etc/android.software.opengles.deqp.level-2022-03-01.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.opengles.deqp.level-2022-03-01.xml \
+    frameworks/native/data/etc/android.software.vulkan.deqp.level-2022-03-01.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.vulkan.deqp.level-2022-03-01.xml
 
 # Public libraries
 PRODUCT_COPY_FILES += \
@@ -232,18 +206,11 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     init.mtkgki.rc
 
-# Keymint
+# Keymint (TNQMIXM uses vendor keymint@1.0-service.mitee)
 PRODUCT_PACKAGES += \
     android.hardware.keymaster@4.0.vendor \
-    android.hardware.security.keymint-V3-ndk.vendor \
-    android.hardware.security.rkp-V3-ndk.vendor \
-    android.hardware.security.secureclock-V1-ndk.vendor \
-    android.hardware.security.sharedsecret-V1-ndk.vendor \
-    lib_android_keymaster_keymint_utils.vendor \
-    libcppbor_external.vendor \
     libkeymaster_messages.vendor \
     libkeymaster_portable.vendor \
-    libkeymint.vendor \
     libtrusty.vendor
 
 PRODUCT_COPY_FILES += \
@@ -279,21 +246,13 @@ PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_PACKAGES += \
     PowerOffAlarm
 
-# Power
-PRODUCT_PACKAGES += \
-    android.hardware.power-service.lineage-libperfmgr
-
-$(call soong_config_set,power_libperfmgr,mode_extension_lib,//$(DEVICE_PATH):libperfmgr-ext.gold)
-
+# Power (TNQMIXM provides vendor.mediatek.hardware.mtkpower@1.0-service)
 PRODUCT_PACKAGES += \
     init.mt6833.power.rc
 
 PRODUCT_PACKAGES += \
     libmtkperf_client_vendor \
-    libpowerhalwrap_vendor \
-    vendor.mediatek.hardware.mtkpower-service.stub
-
-$(call soong_config_set_bool,libmtkperf_client,powerhalwrap_aidl,true)
+    libpowerhalwrap_vendor
 
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json \
@@ -397,8 +356,6 @@ PRODUCT_PACKAGES += \
     android.hardware.vibrator-service.mediatek
 
 # WiFi
-$(call soong_config_set_bool,mediatek_wifi_hal,use_pre_baklava_qpr0_struct,true)
-
 PRODUCT_PACKAGES += \
     android.hardware.wifi-service \
     hostapd \
