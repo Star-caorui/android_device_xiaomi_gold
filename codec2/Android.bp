@@ -29,6 +29,10 @@ cc_binary {
     srcs: ["mediatek.cpp"],
     init_rc: ["android.hardware.media.c2-mediatek.rc"],
     vintf_fragments: ["manifest_media_c2_default.xml"],
+    required: [
+        "android.hardware.media.c2@1.2-extended-seccomp-policy",
+        "android.hardware.media.c2@1.2-mediatek-seccomp-policy",
+    ],
     shared_libs: [
         "libavservices_minijail",
         "//vendor/xiaomi/gold:libcodec2_mtk_c2store",
@@ -46,4 +50,18 @@ cc_binary {
     shared_libs: [
         "//vendor/xiaomi/gold:libcodec2_store_dolby",
     ],
+}
+
+prebuilt_etc {
+    name: "android.hardware.media.c2@1.2-extended-seccomp-policy",
+    src: "android.hardware.media.c2@1.2-extended-seccomp-policy",
+    sub_dir: "seccomp_policy",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "android.hardware.media.c2@1.2-mediatek-seccomp-policy",
+    src: "android.hardware.media.c2@1.2-mediatek-seccomp-policy",
+    sub_dir: "seccomp_policy",
+    vendor: true,
 }
