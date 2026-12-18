@@ -536,7 +536,6 @@ vendor/lib/mt6833/libscltm.so:vendor/lib/libscltm.so
 
 # Media
 vendor/bin/v3avpud
-vendor/etc/media_codecs_performance.xml
 vendor/etc/init/v3avpud.rc
 vendor/lib64/mt6833/libmtk_drvb.so:vendor/lib64/libmtk_drvb.so
 vendor/lib64/AVCSecureVdecCA.so
@@ -634,7 +633,6 @@ vendor/lib64/libnvram.so
 # Dolby
 vendor/bin/hw/vendor.dolby.dms.service
 vendor/etc/init/dms-service.rc
-vendor/etc/media_codecs_dolby_audio.xml
 vendor/etc/vintf/manifest/dms-service.xml
 vendor/lib64/libcodec2_soft_ac4dec.so
 vendor/lib64/libcodec2_soft_ddpdec.so
