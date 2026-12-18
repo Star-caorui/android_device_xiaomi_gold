@@ -288,6 +288,16 @@ PRODUCT_PACKAGES += \
     libstagefright_bufferqueue_helper.vendor \
     libstagefright_foundation.vendor
 
+# NFC
+NFC_SKUS := iron_gl iron_p_gl
+
+PRODUCT_COPY_FILES += \
+    $(foreach sku,$(NFC_SKUS), \
+        $(foreach f,android.hardware.secure_element@1.2-service-mediatek.rc init.stnfc.rc nfc-service-st.rc, \
+            $(DEVICE_PATH)/init/nfc/$(f):$(TARGET_COPY_OUT_ODM)/etc/init/$(sku)/$(f)) \
+        $(foreach f,android.hardware.nfc.hce.xml android.hardware.nfc.hcef.xml android.hardware.nfc.uicc.xml android.hardware.nfc.xml android.hardware.se.omapi.uicc.xml, \
+            frameworks/native/data/etc/$(f):$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_$(sku)/$(f)))
+
 # NVRAM
 PRODUCT_PACKAGES += \
     libnvram_sec
