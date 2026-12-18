@@ -1,0 +1,3711 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Stock's 24 sensor tuning libraries (<sensor>_tuning.so) each name some fifty
+// libCamera_<sensor>_<scene>.so as needed and take no symbol from them. Stock's
+// copies are empty: 36 bytes of code, no data, no exported symbol. These are the
+// same 739 libraries, there only so that the tuning libraries load. The names
+// are the union of what the tuning libraries list as needed.
+
+cc_defaults {
+    name: "gold_camera_scene_lib_defaults",
+    vendor: true,
+    compile_multilib: "64",
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_3rd_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_3rd_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_3rd_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_DouYin",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_FrontLight_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_FrontLight_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_FrontLight_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Instagram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Instagram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_MTXX",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Panorama_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Panorama_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Portrait_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_QQWeChat_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_QQWeChat_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Telegram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Telegram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_TikTok_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_TikTok_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Twitter_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Twitter_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Video_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Video_720P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Whatsapp_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_Whatsapp_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipiraw_XTS_capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_3rd_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_3rd_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_3rd_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_DouYin",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_FrontLight_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_FrontLight_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_FrontLight_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Instagram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Instagram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_MTXX",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Panorama_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Panorama_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Portrait_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_QQWeChat_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_QQWeChat_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Telegram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Telegram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_TikTok_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_TikTok_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Twitter_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Twitter_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Video_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Video_720P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Whatsapp_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_Whatsapp_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3aacfrontmipirawcn_XTS_capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_3rd_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_3rd_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_3rd_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_DouYin",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_FrontLight_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_FrontLight_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_FrontLight_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Instagram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Instagram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_MTXX",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Panorama_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Panorama_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Portrait_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_QQWeChat_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_QQWeChat_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Telegram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Telegram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_TikTok_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_TikTok_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Twitter_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Twitter_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Video_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Video_720P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Whatsapp_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_Whatsapp_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipiraw_XTS_capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_3rd_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_3rd_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_3rd_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_DouYin",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_FrontLight_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_FrontLight_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_FrontLight_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Instagram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Instagram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_MTXX",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Panorama_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Panorama_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Portrait_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_QQWeChat_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_QQWeChat_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Telegram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Telegram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_TikTok_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_TikTok_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Twitter_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Twitter_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Video_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Video_720P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Whatsapp_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_Whatsapp_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_gc16b3sunnyfrontmipirawcn_XTS_capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10aacultramipiraw_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10aacultramipiraw_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10aacultramipiraw_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10aacultramipiraw_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10aacultramipiraw_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10aacultramipiraw_HDR_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10aacultramipiraw_LLHDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10aacultramipiraw_LLHDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10aacultramipiraw_Professional_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10aacultramipiraw_Professional_average",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10aacultramipiraw_Professional_dot",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10aacultramipiraw_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10aacultramipiraw_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10aacultramipiraw_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10aacultramipiraw_Video_720",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10sunnyultramipiraw_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10sunnyultramipiraw_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10sunnyultramipiraw_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10sunnyultramipiraw_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10sunnyultramipiraw_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10sunnyultramipiraw_HDR_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10sunnyultramipiraw_LLHDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10sunnyultramipiraw_LLHDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10sunnyultramipiraw_Professional_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10sunnyultramipiraw_Professional_average",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10sunnyultramipiraw_Professional_dot",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10sunnyultramipiraw_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10sunnyultramipiraw_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10sunnyultramipiraw_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov08d10sunnyultramipiraw_Video_720",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_3rd_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_3rd_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_3rd_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_DouYin",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_FrontLight_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_FrontLight_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_FrontLight_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Instagram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Instagram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_MTXX",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Panorama_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Panorama_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Portrait_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_QQWeChat_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_QQWeChat_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Telegram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Telegram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_TikTok_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_TikTok_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Twitter_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Twitter_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Video_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Video_720P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Whatsapp_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_Whatsapp_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipiraw_XTS_capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_3rd_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_3rd_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_3rd_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_DouYin",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_FrontLight_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_FrontLight_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_FrontLight_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Instagram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Instagram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_MTXX",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Panorama_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Panorama_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Portrait_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_QQWeChat_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_QQWeChat_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Telegram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Telegram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_TikTok_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_TikTok_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Twitter_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Twitter_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Video_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Video_720P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Whatsapp_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_Whatsapp_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qaacfrontmipirawcn_XTS_capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_3rd_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_3rd_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_3rd_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_DouYin",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_FrontLight_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_FrontLight_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_FrontLight_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Instagram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Instagram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_MTXX",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Panorama_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Panorama_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Portrait_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_QQWeChat_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_QQWeChat_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Telegram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Telegram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_TikTok_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_TikTok_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Twitter_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Twitter_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Video_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Video_720P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Whatsapp_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_Whatsapp_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipiraw_XTS_capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_3rd_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_3rd_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_3rd_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_DouYin",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_FrontLight_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_FrontLight_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_FrontLight_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Instagram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Instagram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_MTXX",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Panorama_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Panorama_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Portrait_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_QQWeChat_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_QQWeChat_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Telegram_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Telegram_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_TikTok_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_TikTok_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Twitter_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Twitter_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Video_1080P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Video_720P",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Whatsapp_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_Whatsapp_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov16a1qsunnyfrontmipirawcn_XTS_capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_E2EHDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_E2EHDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_HDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_HDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_P1_YUV",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_Scene_Capture_4cell",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_Scene_Preview_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_Scene_Preview_ZSD_Flash",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_Video_1080_60",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov50d40sunnymainmipiraw_Video_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_3rd_Party_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_3rd_Party_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Capture_Portrait",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_DouYin",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Flash_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_HDR_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_HD_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_HD_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_LLHDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_LLHDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_P1_YUV",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Panorama_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Professional_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Professional_average",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Professional_dot",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_QQ_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_QQ_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Scanner",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Scene_Capture_4cell",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Scene_Preview_ZSD_Flash",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Slow_Motion",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Supernight_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Supernight_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Video_720",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Video_Zoom_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Video_Zoom_720",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Wechat",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_XTS_capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Zoom_Capture2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Zoom_Capture5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Zoom_FaceCapture2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Zoom_FaceCapture5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Zoom_Preview2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipiraw_Zoom_Preview5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_3rd_Party_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_3rd_Party_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Capture_Portrait",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_DouYin",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Flash_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_HDR_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_HD_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_HD_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_LLHDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_LLHDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_P1_YUV",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Panorama_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Professional_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Professional_average",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Professional_dot",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_QQ_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_QQ_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Scanner",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Scene_Capture_4cell",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Scene_Preview_ZSD_Flash",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Slow_Motion",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Supernight_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Supernight_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Video_720",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Video_Zoom_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Video_Zoom_720",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Wechat",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_XTS_capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Zoom_Capture2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Zoom_Capture5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Zoom_FaceCapture2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Zoom_FaceCapture5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Zoom_Preview2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_ov64b40ofilmmainmipirawcn_Zoom_Preview5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_3rd_Party_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_3rd_Party_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Capture_Portrait",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_DouYin",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Flash_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_HDR_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_HD_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_HD_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_ISZ_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_ISZ_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Instagram",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_LLHDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_LLHDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_MTXX",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_P1_YUV",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Panorama_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Professional_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Professional_average",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Professional_dot",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_QQ_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_QQ_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Scanner",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Scene_Capture_4cell",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Scene_Preview_ZSD_Flash",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Slow_Motion",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Supernight_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Supernight_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Supernight_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Telegram",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_TikTok",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Twitter",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Video_1080_Zoom",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Video_720",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Video_720_Zoom",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Wechat",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Whatsapp",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Whatsapp_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_XTS_capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Zoom_Capture2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Zoom_Capture5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Zoom_FaceCapture2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Zoom_FaceCapture5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Zoom_Preview2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipiraw_Zoom_Preview5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_3rd_Party_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_3rd_Party_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Capture_Portrait",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_DouYin",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Flash_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_HDR_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_HD_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_HD_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_ISZ_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_ISZ_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_LLHDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_LLHDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_MTXX",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_P1_YUV",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Panorama_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Professional_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Professional_average",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Professional_dot",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_QQ_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_QQ_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Scanner",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Scene_Capture_4cell",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Scene_Preview_ZSD_Flash",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Slow_Motion",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Supernight_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Supernight_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Supernight_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Video_1080_Zoom",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Video_720",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Video_720_Zoom",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Wechat",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_XTS_capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Zoom_Capture2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Zoom_Capture5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Zoom_FaceCapture2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Zoom_FaceCapture5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Zoom_Preview2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6aacmainmipirawcn_Zoom_Preview5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_3rd_Party_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_3rd_Party_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Capture_Portrait",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_DouYin",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Flash_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_HDR_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_HD_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_HD_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_ISZ_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_ISZ_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Instagram",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_LLHDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_LLHDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_MTXX",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_P1_YUV",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Panorama_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Professional_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Professional_average",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Professional_dot",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_QQ_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_QQ_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Scanner",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Scene_Capture_4cell",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Scene_Preview_ZSD_Flash",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Slow_Motion",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Supernight_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Supernight_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Supernight_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Telegram",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_TikTok",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Twitter",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Video_1080_Zoom",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Video_720",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Video_720_Zoom",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Wechat",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Whatsapp",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Whatsapp_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_XTS_capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Zoom_Capture2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Zoom_Capture5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Zoom_FaceCapture2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Zoom_FaceCapture5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Zoom_Preview2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipiraw_Zoom_Preview5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_3rd_Party_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_3rd_Party_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Capture_Portrait",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_DouYin",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Flash_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_HDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_HDR_Capture_POSITIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_HDR_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_HD_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_HD_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_ISZ_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_ISZ_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_LLHDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_LLHDR_Capture_NEGATIVE",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_MTXX",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_P1_YUV",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Panorama_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Professional_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Professional_average",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Professional_dot",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_QQ_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_QQ_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Scanner",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Scene_Capture_4cell",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Scene_Preview_ZSD_Flash",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Slow_Motion",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Supernight_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Supernight_FaceCapture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Supernight_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Video_1080_Zoom",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Video_720",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Video_720_Zoom",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Wechat",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_XTS_capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Zoom_Capture2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Zoom_Capture5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Zoom_FaceCapture2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Zoom_FaceCapture5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Zoom_Preview2X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_s5khm6semcomainmipirawcn_Zoom_Preview5X",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_Capture_Portrait",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_E2EHDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_E2EHDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_HDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_HDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_P1_YUV",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_Scene_Capture_4cell",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_Scene_Preview_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_Scene_Preview_ZSD_Flash",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipiraw_Video_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_Capture_Portrait",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_E2EHDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_E2EHDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_HDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_HDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_P1_YUV",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_Scene_Capture_4cell",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_Scene_Preview_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_Scene_Preview_ZSD_Flash",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202csaacdepthmipirawcn_Video_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_E2EHDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_E2EHDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_HDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_HDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_P1_YUV",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_Scene_Capture_4cell",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_Scene_Preview_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_Scene_Preview_ZSD_Flash",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunny2depthmipiraw_Video_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_Capture_Portrait",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_E2EHDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_E2EHDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_HDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_HDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_P1_YUV",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_Scene_Capture_4cell",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_Scene_Preview_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_Scene_Preview_ZSD_Flash",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipiraw_Video_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_Capture_Portrait",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_E2EHDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_E2EHDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_HDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_HDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_P1_YUV",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_Scene_Capture_4cell",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_Scene_Preview_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_Scene_Preview_ZSD_Flash",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202cssunnydepthmipirawcn_Video_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_E2EHDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_E2EHDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_HDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_HDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_P1_YUV",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_Scene_Capture_4cell",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_Scene_Preview_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_Scene_Preview_ZSD_Flash",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcsaacmacromipiraw_Video_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_E2EHDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_E2EHDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_Face_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_Flash_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_HDR_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_HDR_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_HDR_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_N3D_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_N3D_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_N3D_Video",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_P1_YUV",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_Scene_Capture",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_Scene_Capture_4cell",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_Scene_Preview",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_Scene_Preview_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_Scene_Preview_ZSD_Flash",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_Video_1080",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
+
+cc_library_shared {
+    name: "libCamera_sc202pcssunnymacromipiraw_Video_4k",
+    defaults: ["gold_camera_scene_lib_defaults"],
+}
