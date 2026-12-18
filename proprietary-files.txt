@@ -2356,3 +2356,4 @@ vendor/lib/hw/audio.primary.mt6833.so
 vendor/lib/hw/gatekeeper.mitee.so
 vendor/lib/hw/sound_trigger.primary.default.so
 vendor/lib/hw/vendor.mediatek.hardware.keymaster_attestation@1.1-impl.so
+vendor/bin/hw/vtservice_hidl

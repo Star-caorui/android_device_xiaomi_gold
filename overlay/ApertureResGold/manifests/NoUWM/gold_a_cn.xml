@@ -1,9 +1,0 @@
-<!-- Copyright (C) 2026 The LineageOS Project; SPDX-License-Identifier: Apache-2.0 -->
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-          package="org.lineageos.aperture.overlay.gold.no_uwm.gold_a_cn">
-    <overlay android:targetPackage="org.lineageos.aperture"
-             android:isStatic="true"
-             android:priority="700"
-             android:requiredSystemPropertyName="ro.boot.product.hardware.sku"
-             android:requiredSystemPropertyValue="gold_a_cn"/>
-</manifest>

@@ -96,14 +96,7 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.bluetooth.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.bluetooth.xml \
     frameworks/native/data/etc/android.hardware.bluetooth_le.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.bluetooth_le.xml
 
-# Camera
-PRODUCT_PACKAGES += \
-    ApertureResGoldNoUWMGoldACn \
-    ApertureResGoldNoUWMGoldAIn \
-    ApertureResGoldNoUWMGoldCn \
-    ApertureResGoldNoUWMIronPGl \
-    ApertureResGoldUWMGoldIn \
-    ApertureResGoldUWMIronGl
+# Camera (Aperture not included in ArrowOS-HK)
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.camera.flash-autofocus.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.flash-autofocus.xml \
@@ -216,9 +209,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.keystore.app_attest_key.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.keystore.app_attest_key.xml
 
-# Lights
-PRODUCT_PACKAGES += \
-    android.hardware.light-service.lineage
+# Lights (provided by TNQMIXM vendor/bin/hw/android.hardware.lights-service.mediatek)
 
 # Media
 PRODUCT_COPY_FILES += \
