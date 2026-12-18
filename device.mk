@@ -292,6 +292,9 @@ PRODUCT_PACKAGES += \
 NFC_SKUS := iron_gl iron_p_gl
 
 PRODUCT_COPY_FILES += \
+    $(call find-copy-subdir-files,*,$(DEVICE_PATH)/configs/nfc,$(TARGET_COPY_OUT_VENDOR)/etc)
+
+PRODUCT_COPY_FILES += \
     $(foreach sku,$(NFC_SKUS), \
         $(foreach f,android.hardware.secure_element@1.2-service-mediatek.rc init.stnfc.rc nfc-service-st.rc, \
             $(DEVICE_PATH)/init/nfc/$(f):$(TARGET_COPY_OUT_ODM)/etc/init/$(sku)/$(f)) \

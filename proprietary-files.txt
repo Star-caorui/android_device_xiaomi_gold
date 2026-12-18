@@ -575,8 +575,6 @@ vendor/lib64/vpp_hdrmeta_handler_plugin.so
 vendor/bin/STFlashTool
 vendor/bin/hw/android.hardware.nfc-service-st
 vendor/bin/hw/android.hardware.secure_element@1.2-service-mediatek
-vendor/etc/libnfc-hal-st.conf
-vendor/etc/libnfc-nci.conf
 vendor/lib64/nfc_nci.st21nfc.st.so
 
 # Audio parser used by the booting aurisys configuration
