@@ -2357,11 +2357,11 @@ vendor/bin/hw/vtservice_hidl
 # TNQMIXM (Android 13) IMS / VTService from system.img
 system/bin/vtservice
 system/etc/init/init.vtservice.rc
-system/framework/mediatek-ims-base.jar
-system/framework/mediatek-ims-common.jar
-system/framework/mediatek-ims-extension-plugin.jar
-system/framework/mediatek-telephony-base.jar
-system/framework/mediatek-telephony-common.jar
+-system/framework/mediatek-ims-base.jar
+-system/framework/mediatek-ims-common.jar
+-system/framework/mediatek-ims-extension-plugin.jar
+-system/framework/mediatek-telephony-base.jar
+-system/framework/mediatek-telephony-common.jar
 system/lib64/libcomutils.so
 system/lib64/libimsma.so
 system/lib64/libimsma_adapt.so
@@ -2375,9 +2375,9 @@ system/lib64/libsource.so
 system/lib64/libvcodec_cap.so
 system/lib64/libvcodec_capenc.so
 system/lib64/libvt_avsync.so
-system/priv-app/ImsService/ImsService.apk
-system/priv-app/MtkGbaService/MtkGbaService.apk
-system/priv-app/MtkTelephonyAssist/MtkTelephonyAssist.apk
+-system/priv-app/ImsService/ImsService.apk
+-system/priv-app/MtkGbaService/MtkGbaService.apk
+-system/priv-app/MtkTelephonyAssist/MtkTelephonyAssist.apk
 system/etc/permissions/privapp-permissions-mediatek.xml
 system/etc/permissions/com.mediatek.wfo.legacy.xml
 system/etc/sysconfig/com.mediatek.ims.config.xml
