@@ -1,0 +1,33 @@
+From 87f87dd99e8531e26221841b238a8a505554cf6f Mon Sep 17 00:00:00 2001
+From: Ayus Chatterjee <ayuschatterjee2003@gmail.com>
+Date: Fri, 18 Dec 2026 03:17:49 +0800
+Subject: [PATCH] aconfig: Disable delete_cdma in cp2a
+
+Android 17 (cp2a) flips delete_cdma to ENABLED, which stops UiccCardApplication
+from creating RuimRecords / RuimFileHandler / CsimFileHandler and forces
+UiccProfile onto 3GPP. Carriers that still rely on CDMA2000 or CSIM
+(for example Yemen Mobile 421/11) end up with no service.
+
+Flip it back to DISABLED so 3GPP2 UICC apps and CDMA code paths stay active.
+
+Change-Id: I294018e02c7c06a6643f193f4c3030e2d0563df3
+---
+ .../delete_cdma_flag_values.textproto                           | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/aconfig/cp2a/com.android.internal.telephony.flags/delete_cdma_flag_values.textproto b/aconfig/cp2a/com.android.internal.telephony.flags/delete_cdma_flag_values.textproto
+index b56c097..3c635b2 100644
+--- a/aconfig/cp2a/com.android.internal.telephony.flags/delete_cdma_flag_values.textproto
++++ b/aconfig/cp2a/com.android.internal.telephony.flags/delete_cdma_flag_values.textproto
+@@ -1,6 +1,6 @@
+ flag_value {
+   package: "com.android.internal.telephony.flags"
+   name: "delete_cdma"
+-  state: ENABLED
++  state: DISABLED
+   permission: READ_ONLY
+ }
+-- 
+2.47.3
+
+
