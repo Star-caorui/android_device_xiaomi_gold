@@ -1541,7 +1541,6 @@ vendor/etc/camera/morpho_image_refiner_tuning_params_vendor_ultra_hdr.xml
 vendor/etc/camera/morpho_image_refiner_tuning_params_vendor_ultra_llhdr.xml
 vendor/etc/camera/sceneDetection.xml
 vendor/etc/camera/sg_pre_model
-odm/etc/camera/camerabooster.json
 
 # Connectivity
 vendor/etc/init/hw/init.connectivity.rc
@@ -1759,24 +1758,6 @@ vendor/etc/st21nfc_conf.txt
 vendor/firmware/st21nfc_fw.bin
 vendor/firmware/st21nfc_fw7.bin
 vendor/lib64/nfc_nci.st21nfc.st.so
-odm/etc/init/iron_gl/android.hardware.secure_element@1.2-service-mediatek.rc
-odm/etc/init/iron_gl/init.stnfc.rc
-odm/etc/init/iron_gl/nfc-service-st.rc
-odm/etc/init/iron_p_gl/android.hardware.secure_element@1.2-service-mediatek.rc
-odm/etc/init/iron_p_gl/init.stnfc.rc
-odm/etc/init/iron_p_gl/nfc-service-st.rc
-odm/etc/permissions/sku_iron_gl/android.hardware.nfc.hce.xml
-odm/etc/permissions/sku_iron_gl/android.hardware.nfc.hcef.xml
-odm/etc/permissions/sku_iron_gl/android.hardware.nfc.uicc.xml
-odm/etc/permissions/sku_iron_gl/android.hardware.nfc.xml
-odm/etc/permissions/sku_iron_gl/android.hardware.se.omapi.uicc.xml
-odm/etc/permissions/sku_iron_p_gl/android.hardware.nfc.hce.xml
-odm/etc/permissions/sku_iron_p_gl/android.hardware.nfc.hcef.xml
-odm/etc/permissions/sku_iron_p_gl/android.hardware.nfc.uicc.xml
-odm/etc/permissions/sku_iron_p_gl/android.hardware.nfc.xml
-odm/etc/permissions/sku_iron_p_gl/android.hardware.se.omapi.uicc.xml
-odm/etc/vintf/manifest_iron_gl.xml
-odm/etc/vintf/manifest_iron_p_gl.xml
 
 # Audio parser used by the booting aurisys configuration
 vendor/lib64/libmtkspparser.so
