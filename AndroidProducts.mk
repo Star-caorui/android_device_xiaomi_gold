@@ -4,4 +4,8 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_gold.mk
+    $(LOCAL_DIR)/arrow_gold.mk
+
+COMMON_LUNCH_CHOICES := \
+    arrow_gold-userdebug \
+    arrow_gold-user
