@@ -167,9 +167,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     XiaomiDolby
 
-# Hotword enrollment
-PRODUCT_COPY_FILES += \
-    $(DEVICE_PATH)/configs/permissions/privapp-permissions-hotword.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-hotword.xml
+# Hotword enrollment (handled by vendor/gapps in ArrowOS-HK)
 
 # Health
 PRODUCT_PACKAGES += \

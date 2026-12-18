@@ -1823,10 +1823,6 @@ vendor/lib64/libdlbdsservice.so
 vendor/lib64/vendor.dolby.hardware.dms@2.0.so
 
 # Hotword enrollment
-product/priv-app/HotwordEnrollmentXGoogleRISCV_WIDEBAND/HotwordEnrollmentXGoogleRISCV_WIDEBAND.apk
-product/priv-app/HotwordEnrollmentYGoogleRISCV_WIDEBAND/HotwordEnrollmentYGoogleRISCV_WIDEBAND.apk
-system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml
-system_ext/framework/com.android.hotwordenrollment.common.util.jar
 
 # IMS
 system_ext/lib64/vendor.mediatek.hardware.videotelephony@1.0.so
@@ -2382,3 +2378,6 @@ system/lib64/libvt_avsync.so
 system/priv-app/ImsService/ImsService.apk
 system/priv-app/MtkGbaService/MtkGbaService.apk
 system/priv-app/MtkTelephonyAssist/MtkTelephonyAssist.apk
+system/etc/permissions/privapp-permissions-mediatek.xml
+system/etc/permissions/com.mediatek.wfo.legacy.xml
+system/etc/sysconfig/com.mediatek.ims.config.xml
