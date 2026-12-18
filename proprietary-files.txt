@@ -788,9 +788,6 @@ vendor/etc/thermal-video.conf
 vendor/etc/thermal-videochat.conf
 vendor/etc/thermald-devices.conf
 
-# WiFi
-vendor/etc/wifi/p2p_supplicant_overlay.conf
-
 # Charging (Mi Turbo)
 vendor/bin/batterysecret
 
