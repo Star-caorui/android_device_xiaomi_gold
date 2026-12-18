@@ -163,6 +163,9 @@ VENDOR_SECURITY_PATCH := 2026-02-01
 
 # vintf
 DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/manifest.xml
+ODM_MANIFEST_SKUS := iron_gl iron_p_gl
+ODM_MANIFEST_IRON_GL_FILES := $(DEVICE_PATH)/configs/vintf/manifest_nfc.xml
+ODM_MANIFEST_IRON_P_GL_FILES := $(DEVICE_PATH)/configs/vintf/manifest_nfc.xml
 DEVICE_MATRIX_FILE := hardware/mediatek/vintf/mediatek_compatibility_matrix_aidl.xml
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     hardware/xiaomi/vintf/xiaomi_framework_compatibility_matrix.xml \
