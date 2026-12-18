@@ -2047,7 +2047,6 @@ vendor/etc/camera/morpho_image_refiner_tuning_params_vendor_ultra_hdr.xml
 vendor/etc/camera/morpho_image_refiner_tuning_params_vendor_ultra_llhdr.xml
 vendor/etc/camera/sceneDetection.xml
 vendor/etc/camera/sg_pre_model
-odm/etc/camera/camerabooster.json
 
 # Connectivity (Firmware)
 vendor/firmware/WMT_SOC.cfg
