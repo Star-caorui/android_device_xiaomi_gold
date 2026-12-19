@@ -5,3 +5,7 @@ on boot
     # Override init.cgroup.rc's post-fs-data governor selection on both clusters.
     write /sys/devices/system/cpu/cpufreq/policy0/scaling_governor schedutil
     write /sys/devices/system/cpu/cpufreq/policy6/scaling_governor schedutil
+
+on property:sys.boot_completed=1
+    # Restore the top-app latency hint after init.cgroup.rc clears the boot boosts.
+    write /dev/cpuctl/top-app/cpu.uclamp.latency_sensitive 1
