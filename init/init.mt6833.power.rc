@@ -9,3 +9,6 @@ on boot
 on property:sys.boot_completed=1
     # Restore the top-app latency hint after init.cgroup.rc clears the boot boosts.
     write /dev/cpuctl/top-app/cpu.uclamp.latency_sensitive 1
+
+    # Give background dex compilation less CPU time when other tasks compete.
+    write /dev/cpuctl/dex2oat/cpu.shares 512
