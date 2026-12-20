@@ -56,14 +56,6 @@ vendor/lib64/libspeech_enh_lib.so;FIX_SONAME
 vendor/lib64/libspeechparser_vendor.so
 vendor/lib64/libxlog.so
 vendor/lib64/libmisight.so
-vendor/etc/a2dp_audio_policy_configuration.xml
-vendor/etc/a2dp_in_audio_policy_configuration.xml
-vendor/etc/audio_policy_configuration_bluetooth_legacy_hal.xml
-vendor/etc/bluetooth_offload_audio_policy_configuration.xml
-vendor/etc/usb_audio_policy_configuration.xml
-vendor/etc/aidl/le_audio/aidl_audio_set_configurations.json
-vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.json
-vendor/etc/le_audio_codec_capabilities.xml
 
 # Bluetooth (Driver)
 vendor/lib64/libbluetooth_audio_session_aidl_mtk.so
