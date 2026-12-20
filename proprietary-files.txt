@@ -1292,6 +1292,9 @@ vendor/etc/gralloc/vpu.xml
 vendor/etc/mali_platform.config
 
 # Picture Quality (Configs)
+vendor/etc/cust_color_dsi_n17_36_02_0a_dsc_vdo.xml
+vendor/etc/cust_color_dsi_n17_36_0f_0c_dsc_vdo.xml
+vendor/etc/cust_color_dsi_n17_42_0d_0b_dsc_vdo.xml
 vendor/etc/pq_flag.xml
 
 # Media (Configs)
