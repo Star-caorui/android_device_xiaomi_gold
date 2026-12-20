@@ -5,6 +5,9 @@ on late-init
     setprop vendor.powerhal.init 1
 
 on post-fs-data
+    # Leave memory compaction to allocation requests.
+    write /proc/sys/vm/compaction_proactiveness 0
+
     # Keep both clusters boosted after init.cgroup.rc drops the early CPU floors.
     write /sys/devices/system/cpu/cpufreq/policy0/scaling_governor performance
     write /sys/devices/system/cpu/cpufreq/policy6/scaling_governor performance
