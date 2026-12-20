@@ -1,0 +1,14 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Stock's libwvkeyboxext.so names libTEECommon.so as needed and takes no symbol
+// from it. Stock's copy is empty: no data and no exported symbol. It is built
+// here only so that libwvkeyboxext.so loads.
+
+cc_library_shared {
+    name: "libTEECommon",
+    vendor: true,
+    compile_multilib: "64",
+}

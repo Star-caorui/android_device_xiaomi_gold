@@ -71,7 +71,6 @@ vendor/lib64/hw/vendor.mediatek.hardware.camera.postproc_aidl@1.0-impl.so
 vendor/lib64/lib3a.ae.core.so
 vendor/lib64/lib3a.ae.so
 vendor/lib64/lib3a.af.core.so
-vendor/lib64/lib3a.af.so
 vendor/lib64/lib3a.awb.core.so
 vendor/lib64/lib3a.ccudrv.so
 vendor/lib64/lib3a.ccuif.so
@@ -201,7 +200,6 @@ vendor/lib64/libfeature_rss.so
 vendor/lib64/libfeatureiodrv_mem.so
 vendor/lib64/libged.so
 vendor/lib64/libheichal.so
-vendor/lib64/libimageio.so
 vendor/lib64/libimageio_plat_drv.so
 vendor/lib64/libimageio_plat_pipe.so
 vendor/lib64/libjpeg-alpha-oal_vendor.so
@@ -698,7 +696,6 @@ vendor/lib64/vendor.xiaomi.sensor.citsensorservice@1.1.so
 # Trusted Execution Environment (TEE)
 vendor/bin/tee-supplicant
 vendor/etc/init/tee-supplicant.rc
-vendor/lib64/libTEECommon.so
 vendor/lib64/libgz_gp_client.so
 vendor/lib64/libgz_uree.so
 vendor/lib64/libteecli.so

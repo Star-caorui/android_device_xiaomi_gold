@@ -1,0 +1,22 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Stock's camera libraries name these two as needed and take no symbol from
+// them. Stock's copies are empty: no data, and no exported symbol but the
+// linker's own boundary marks. They are built here only so that the libraries
+// that name them load.
+
+cc_library_shared {
+    name: "lib3a.af",
+    vendor: true,
+    compile_multilib: "64",
+    stl: "none",
+}
+
+cc_library_shared {
+    name: "libimageio",
+    vendor: true,
+    compile_multilib: "64",
+}
