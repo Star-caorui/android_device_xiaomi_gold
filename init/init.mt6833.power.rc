@@ -5,6 +5,9 @@ on late-init
     setprop vendor.powerhal.init 1
 
 on post-fs-data
+    # Prefer swapping inactive app memory to zRAM over dropping file cache.
+    write /proc/sys/vm/swappiness 120
+
     # Leave memory compaction to allocation requests.
     write /proc/sys/vm/compaction_proactiveness 0
 
