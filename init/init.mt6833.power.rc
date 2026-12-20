@@ -18,6 +18,9 @@ on post-fs-data
 on property:sys.boot_completed=1
     write /sys/devices/platform/11270000.ufshci/clkgate_enable 1
 
+    # Override init.project.rc to start background reclaim sooner.
+    write /proc/sys/vm/watermark_scale_factor 50
+
     write /sys/devices/system/cpu/cpufreq/policy0/scaling_governor schedutil
     write /sys/devices/system/cpu/cpufreq/policy6/scaling_governor schedutil
 
