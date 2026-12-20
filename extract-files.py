@@ -135,19 +135,15 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('android.hardware.camera.common-V2-ndk.so', 'android.hardware.camera.common-V1-ndk.so'),
 
     # worst patching spree you will see in your life
-    ('vendor/lib/hw/mapper.mediatek.so',
-     'vendor/lib64/hw/mapper.mediatek.so',
-     'vendor/lib/egl/libGLES_mali.so',
+    ('vendor/lib64/hw/mapper.mediatek.so',
      'vendor/lib64/egl/libGLES_mali.so',
      'vendor/bin/hw/android.hardware.graphics.allocator-V2-service-mediatek',
      'vendor/lib64/vendor.mediatek.hardware.camera.isphal-V1-ndk.so',
      'vendor/lib64/hw/android.hardware.graphics.allocator-V2-mediatek.so',
      'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V4-ndk.so',
      'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V2-ndk.so',
-     'vendor/lib/vendor.mediatek.hardware.pq_aidl-V2-ndk.so',
      'vendor/lib64/libmtkcam_grallocutils.so',
      'vendor/lib64/libcodec2_fsr.so',
-     'vendor/lib/libgpud.so',
      'vendor/lib64/libgpud.so'): blob_fixup()
         .replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
 
@@ -159,11 +155,6 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('AHardwareBuffer_lockPlanes')
         .clear_symbol_version('AHardwareBuffer_release')
         .clear_symbol_version('AHardwareBuffer_unlock'),
-
-    'vendor/lib/libvcodec_oal.so': blob_fixup()
-        .clear_symbol_version('__aeabi_memcpy')
-        .clear_symbol_version('__aeabi_memset')
-        .clear_symbol_version('__gnu_Unwind_Find_exidx'),
 
     # libtinyxml
     ('vendor/lib64/libsilkybrightnesscore.so',
@@ -194,6 +185,10 @@ blob_fixups: blob_fixups_user_type = {
     ('vendor/lib64/libcodec2_mtk_vdec.so',
      'vendor/lib64/libcodec2_mtk_venc.so'): blob_fixup()
         .replace_needed('libformatter.so', 'libformatter_mtk.so'),
+
+    # Start v3avpud in class hal with Codec2 so the VCU IPI is up before media.codeclist.generator runs.
+    'vendor/etc/init/v3avpud.rc': blob_fixup()
+        .regex_replace('class main', 'class hal'),
 
     # mtk pq
     'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V7-ndk.so': blob_fixup()

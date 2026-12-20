@@ -372,11 +372,9 @@ vendor/lib64/libgf_hal.so
 vendor/lib64/libmifpext.so
 
 # FuelGauge
-vendor/bin/fuelgauged
 vendor/bin/fuelgauged_nvram
 vendor/etc/init/fuelgauged_init.rc
 vendor/etc/init/fuelgauged_nvram_init.rc
-vendor/lib/libfgauge_gm30.so
 vendor/lib64/libfgauge_gm30.so
 
 # Gatekeeper
@@ -409,62 +407,39 @@ vendor/etc/init/display.rc
 vendor/etc/vintf/manifest/manifest_allocator.xml
 vendor/etc/vintf/manifest/manifest_hwcomposer.xml
 vendor/etc/vintf/manifest/mapper.mediatek.xml
-vendor/lib/libged.so
-vendor/lib/libgralloc_extra.so
-vendor/lib/mt6833/libmml.so:vendor/lib/libmml.so
-vendor/lib/egl/libGLES_mali.so
-vendor/lib/egl/libGLES_meow.so
-vendor/lib/egl/libMEOW_data.so
-vendor/lib/egl/libMEOW_gift.so
-vendor/lib/egl/libMEOW_qt.so
-vendor/lib/egl/libMEOW_trace.so
 vendor/lib64/egl/libGLES_mali.so
 vendor/lib64/egl/libGLES_meow.so
 vendor/lib64/egl/libMEOW_data.so
 vendor/lib64/egl/libMEOW_gift.so
 vendor/lib64/egl/libMEOW_qt.so
 vendor/lib64/egl/libMEOW_trace.so
-vendor/lib/arm.graphics-V5-ndk.so
 vendor/lib64/arm.graphics-V5-ndk.so
 vendor/lib64/hw/android.hardware.graphics.allocator-V2-mediatek.so
 vendor/lib64/hw/hwcomposer.mt6833.so
-vendor/lib/hw/mapper.mediatek.so
 vendor/lib64/hw/mapper.mediatek.so
-vendor/lib/hw/vulkan.mali.so
 vendor/lib64/hw/vulkan.mali.so
-vendor/lib/mt6833/libaiselector.so:vendor/lib/libaiselector.so
-vendor/lib/mt6833/libdpframework.so:vendor/lib/libdpframework.so
-vendor/lib/libDefaultFpsActor.so
-vendor/lib/libFrameRecord.so
-vendor/lib/libNoFpsActor.so
 vendor/lib64/mt6833/libaiselector.so:vendor/lib64/libaiselector.so
 vendor/lib64/mt6833/libdpframework.so:vendor/lib64/libdpframework.so
 vendor/lib64/libDefaultFpsActor.so
 vendor/lib64/libFrameRecord.so
 vendor/lib64/libNoFpsActor.so
-vendor/lib/libaal_sec.so
 vendor/lib64/libaal_cust.so
 vendor/lib64/libaal_key.so
 vendor/lib64/libaal_sec.so
 vendor/lib64/libaalservice.so
 vendor/lib64/libappgamepq.so
 vendor/lib64/libcomposer_ext.so
-vendor/lib/libgpu_aux.so
 vendor/lib64/libgpu_aux.so
-vendor/lib/libgpud.so
 vendor/lib64/libgpud.so
 vendor/lib64/libgpudataproducer.so
 vendor/lib64/libgralloc_extra.so
-vendor/lib/libgralloc_metadata.so
 vendor/lib64/libgralloc_metadata.so
-vendor/lib/libgralloctypes_mtk.so
 vendor/lib64/libgralloctypes_mtk.so
 vendor/lib64/libhdrvideo.so
 vendor/lib64/libmml.so
 vendor/lib64/libOpenCL.so
 vendor/lib64/libscltm.so
 vendor/lib64/libsilkybrightnesscore.so
-vendor/lib/libOpenCL.so
 vendor/lib64/vendor.mediatek.hardware.composer_ext-V1-ndk.so
 vendor/lib64/vendor.mediatek.hardware.composer_ext@1.0.so
 
@@ -480,12 +455,6 @@ vendor/etc/vintf/manifest/android.hardware.security.sharedsecret-service.mitee.x
 # Picture Quality
 vendor/bin/hw/vendor.mediatek.hardware.pq_aidl-service
 vendor/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc
-vendor/lib/libpq_sec.so
-vendor/lib/libpqhdrmetaparser.so
-vendor/lib/libpqsharememory.so
-vendor/lib/libpqtuning.so
-vendor/lib/libsdrparser.so
-vendor/lib/vendor.mediatek.hardware.pq_aidl-V2-ndk.so
 vendor/lib64/libpq_cust_base.so
 vendor/lib64/libpq_sec.so
 vendor/lib64/libpqframework.so
@@ -516,18 +485,10 @@ vendor/lib64/librgbwlightsensor.so
 vendor/lib64/mt6833/libdre.so:vendor/lib64/libdre.so
 vendor/lib64/libpcdbi.so
 vendor/lib64/libpcdmr.so
-vendor/lib/libaal_key.so
-vendor/lib/libappgamepq.so
-vendor/lib/mt6833/libdre.so:vendor/lib/libdre.so
-vendor/lib/libgamehdr.so
-vendor/lib/mt6833/libhdrvideo.so:vendor/lib/libhdrvideo.so
-vendor/lib/libpcdbi.so
-vendor/lib/libpcdmr.so
-vendor/lib/libpq_cust_base.so
-vendor/lib/mt6833/libscltm.so:vendor/lib/libscltm.so
 
 # Media
-vendor/bin/v3avpud
+# Pinned from beryl (OS3); gold OS3 ships 64-bit vcodec libs but keeps a 32-bit v3avpud binary
+vendor/bin/v3avpud|83eeb6c2de27147fe01610e6786023a777971b5b
 vendor/etc/init/v3avpud.rc
 vendor/lib64/mt6833/libmtk_drvb.so:vendor/lib64/libmtk_drvb.so
 vendor/lib64/AVCSecureVdecCA.so
@@ -537,17 +498,9 @@ vendor/lib64/libAVCSecureVencCA.so
 vendor/lib64/libvcodec_oal.so
 vendor/lib64/libvcodecdrv_header_stub.so
 vendor/lib64/libvpu5.so
-vendor/lib/mt6833/libmtk_drvb.so:vendor/lib/libmtk_drvb.so
-vendor/lib/libbwc.so
-vendor/lib/libvcodecdrv_v3a.so
-vendor/lib/libvcodec_utility_v3a.so
-vendor/lib/libvcodec_oal.so
-vendor/lib/libvpudv3a_vcodec.so
-vendor/lib/AVCSecureVdecCA.so
-vendor/lib/HEVCSecureVdecCA.so
-vendor/lib/VP9SecureVdecCA.so
-vendor/lib/libAVCSecureVencCA.so
-vendor/lib/libmtcloader.so
+vendor/lib64/libvcodecdrv_v3a.so
+vendor/lib64/libvcodec_utility_v3a.so
+vendor/lib64/libvpudv3a_vcodec.so
 
 # Media (Codec2)
 vendor/lib64/libcodec2_fsr.so
@@ -573,7 +526,6 @@ vendor/lib64/nfc_nci.st21nfc.st.so
 vendor/lib64/libmtkspparser.so
 
 # MMAgent
-vendor/lib/vendor.mediatek.hardware.mmagent-V1-ndk.so
 vendor/lib64/libmmagent.so
 vendor/lib64/vendor.mediatek.hardware.mmagent-V1-ndk.so
 vendor/lib64/vendor.mediatek.hardware.mmagent@1.0.so
@@ -582,7 +534,6 @@ vendor/lib64/vendor.mediatek.hardware.mmagent@1.1.so
 # MMS
 vendor/bin/hw/vendor.mediatek.hardware.mms-service
 vendor/etc/init/vendor.mediatek.hardware.mms-service.rc
-vendor/lib/vendor.mediatek.hardware.mms-V1-ndk.so
 vendor/lib64/vendor.mediatek.hardware.mms-V1-ndk.so
 
 # NetD Agent
@@ -745,7 +696,6 @@ vendor/lib64/sensors.touch.detect.so
 vendor/lib64/vendor.xiaomi.sensor.citsensorservice@1.1.so
 
 # Trusted Execution Environment (TEE)
-vendor/lib/libgz_uree.so
 vendor/bin/tee-supplicant
 vendor/etc/init/tee-supplicant.rc
 vendor/lib64/libTEECommon.so
@@ -753,7 +703,6 @@ vendor/lib64/libgz_gp_client.so
 vendor/lib64/libgz_uree.so
 vendor/lib64/libteecli.so
 vendor/lib64/libthha.so
-vendor/lib/libgz_gp_client.so
 
 # Thermal
 vendor/bin/mi_thermald

@@ -215,6 +215,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/permissions/privapp-permissions-hotword.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-hotword.xml
 
+# FuelGauge
+PRODUCT_PACKAGES += \
+    fuelgauged
+
 # Health
 PRODUCT_PACKAGES += \
     android.hardware.health-service.mediatek \
