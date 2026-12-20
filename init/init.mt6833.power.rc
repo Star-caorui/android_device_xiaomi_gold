@@ -4,10 +4,15 @@ on late-init
 
     setprop vendor.powerhal.init 1
 
-on post-fs-data
+on fs
     # Prefer swapping inactive app memory to zRAM over dropping file cache.
     write /proc/sys/vm/swappiness 120
 
+    # Avoid decompressing extra pages on swap-in.
+    write /proc/sys/vm/page-cluster 0
+    write /sys/kernel/mm/swap/vma_ra_enabled false
+
+on post-fs-data
     # Leave memory compaction to allocation requests.
     write /proc/sys/vm/compaction_proactiveness 0
 
@@ -18,7 +23,7 @@ on post-fs-data
 on property:sys.boot_completed=1
     write /sys/devices/platform/11270000.ufshci/clkgate_enable 1
 
-    # Override init.project.rc to start background reclaim sooner.
+    # Start background reclaim sooner to reduce stalls during allocation.
     write /proc/sys/vm/watermark_scale_factor 50
 
     write /sys/devices/system/cpu/cpufreq/policy0/scaling_governor schedutil
