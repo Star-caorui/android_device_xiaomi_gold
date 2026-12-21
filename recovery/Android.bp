@@ -1,0 +1,15 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_prebuilt_binary {
+    name: "busybox_recovery",
+    stem: "busybox",
+    srcs: ["busybox"],
+    recovery: true,
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}

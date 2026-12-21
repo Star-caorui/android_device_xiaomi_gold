@@ -230,6 +230,7 @@ $(call soong_config_set,lineage_health,charging_control_charging_path,/sys/class
 
 # Init
 PRODUCT_PACKAGES += \
+    busybox_recovery \
     fstab.enableswap \
     init.cgroup.rc \
     init.mt6833.rc \
