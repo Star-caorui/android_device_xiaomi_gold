@@ -1,2 +1,36 @@
 on late-init
+    # Keep UFS clocks on between boot reads. Charger-only mode skips late-init.
+    write /sys/devices/platform/11270000.ufshci/clkgate_enable 0
+
     setprop vendor.powerhal.init 1
+
+on fs
+    # Prefer swapping inactive app memory to zRAM over dropping file cache.
+    write /proc/sys/vm/swappiness 120
+
+    # Avoid decompressing extra pages on swap-in.
+    write /proc/sys/vm/page-cluster 0
+    write /sys/kernel/mm/swap/vma_ra_enabled false
+
+on post-fs-data
+    # Leave memory compaction to allocation requests.
+    write /proc/sys/vm/compaction_proactiveness 0
+
+    # Keep both clusters boosted after init.cgroup.rc drops the early CPU floors.
+    write /sys/devices/system/cpu/cpufreq/policy0/scaling_governor performance
+    write /sys/devices/system/cpu/cpufreq/policy6/scaling_governor performance
+
+on property:sys.boot_completed=1
+    write /sys/devices/platform/11270000.ufshci/clkgate_enable 1
+
+    # Start background reclaim sooner to reduce stalls during allocation.
+    write /proc/sys/vm/watermark_scale_factor 50
+
+    write /sys/devices/system/cpu/cpufreq/policy0/scaling_governor schedutil
+    write /sys/devices/system/cpu/cpufreq/policy6/scaling_governor schedutil
+
+    # Restore the top-app latency hint after init.cgroup.rc clears the boot boosts.
+    write /dev/cpuctl/top-app/cpu.uclamp.latency_sensitive 1
+
+    # Give background dex compilation less CPU time when other tasks compete.
+    write /dev/cpuctl/dex2oat/cpu.shares 512

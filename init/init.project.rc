@@ -113,10 +113,6 @@ on property:sys.boot_completed=1
 #N17 code for HQ-404538 by p-zhangshuaibing1 at 2024.9.4 end
 
 on property:sys.boot_completed=1
-    # N17-V code for BUGN17AUPV-431 by p-pangshanzheng1 at 2024/10/25 start
-    write /proc/sys/vm/watermark_scale_factor 10
-    # N17-V code for BUGN17AUPV-431 by p-pangshanzheng1 at 2024/10/25 end
-
 #widevine driver node
     chmod 0660 /dev/drm_wv
     chown media system /dev/drm_wv
