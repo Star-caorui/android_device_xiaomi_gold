@@ -162,7 +162,7 @@
       "PowerHint": "GAME",
       "Node": "UclampTopAppMin",
       "Duration": 0,
-      "Value": "100"
+      "Value": "60"
     },
     {
       "PowerHint": "GAME",
