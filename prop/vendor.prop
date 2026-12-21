@@ -77,7 +77,7 @@ ro.hardware.gatekeeper=mitee
 ro.vendor.gps.chrdev=gps_drv_stp
 
 # Graphics
-ro.vendor.mtk_aal_support=1
+ro.vendor.mtk_aal_support=0
 ro.vendor.composer_version=3.3
 ro.vendor.display.type=oled
 ro.vendor.colorpick_adjust=true
@@ -201,10 +201,10 @@ ro.vendor.pq.mtk_disp_tdshp_support=0
 ro.vendor.pq.mtk_disp_color_support=1
 ro.vendor.pq.mtk_disp_ccorr_support=1
 ro.vendor.pq.mtk_disp_gamma_support=1
-ro.vendor.pq.mtk_aal_support=1
+ro.vendor.pq.mtk_aal_support=0
 ro.vendor.pq.mtk_dre30_support=0
 ro.vendor.pq.mtk_disp_game_pq_support=0
-ro.vendor.pq.mtk_backlight_smooth_support=0
+ro.vendor.pq.mtk_backlight_smooth_support=1
 ro.vendor.pq.mtk_ultra_dimming_support=0
 ro.vendor.pq.mtk_blulight_def_support=1
 
@@ -338,3 +338,4 @@ ro.vendor.wifi.sap.interface=ap0
 
 # Zygote
 zygote.critical_window.minute=10
+persist.sys.pq.aal.enable=0

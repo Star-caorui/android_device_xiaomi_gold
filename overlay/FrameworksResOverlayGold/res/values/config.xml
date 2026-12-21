@@ -419,6 +419,20 @@
          non-zero. -->
     <integer name="config_defaultPeakRefreshRate">120</integer>
 
+    <!-- Anti-flicker: Hold display at 120Hz when screen brightness is <= 70 (scale 1-255)
+         to avoid noticeable AMOLED gamma jumping and 60Hz PWM strobe in low brightness -->
+    <integer-array name="config_brightnessThresholdsOfPeakRefreshRate">
+        <item>70</item>
+    </integer-array>
+
+    <!-- Low zone lux threshold (50000 lux ensures protection regardless of room lighting) -->
+    <integer-array name="config_ambientThresholdsOfPeakRefreshRate">
+        <item>50000</item>
+    </integer-array>
+
+    <!-- Force 120Hz in the low-brightness zone defined above -->
+    <integer name="config_defaultRefreshRateInZone">120</integer>
+
     <!-- Whether a software navigation bar should be shown. NOTE: in the future this may be
          autodetected from the Configuration. -->
     <bool name="config_showNavigationBar">true</bool>

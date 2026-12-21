@@ -49,4 +49,24 @@
             </point>
         </sdrHdrRatioMap>
     </highBrightnessMode>
+    <refreshRate>
+        <defaultPeakRefreshRate>120</defaultPeakRefreshRate>
+        <lowerBlockingZoneConfigs>
+            <defaultRefreshRate>120</defaultRefreshRate>
+            <blockingZoneThreshold>
+                <displayBrightnessPoint>
+                    <lux>50</lux>
+                    <nits>100.0</nits>
+                </displayBrightnessPoint>
+                <displayBrightnessPoint>
+                    <lux>60</lux>
+                    <nits>100.0</nits>
+                </displayBrightnessPoint>
+                <displayBrightnessPoint>
+                    <lux>50000</lux>
+                    <nits>100.0</nits>
+                </displayBrightnessPoint>
+            </blockingZoneThreshold>
+        </lowerBlockingZoneConfigs>
+    </refreshRate>
 </displayConfiguration>
