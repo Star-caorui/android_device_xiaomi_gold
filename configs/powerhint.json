@@ -101,6 +101,7 @@
       "Path": "/sys/kernel/ged/hal/custom_boost_gpu_freq",
       "Values": [
         "44",
+        "0",
         "16",
         "32"
       ],
@@ -185,7 +186,7 @@
       "PowerHint": "EXPENSIVE_RENDERING",
       "Node": "GPUExpensiveRendering",
       "Duration": 0,
-      "Value": "32"
+      "Value": "0"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
