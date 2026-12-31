@@ -101,7 +101,7 @@ mtk_cpu_power_throttling.ko
 mtk_cpuhp.ko
 mtk_disp_sec.ko
 mtk_dynamic_loading_throttling.ko
-mtk_fpsgo.ko
+mtk_fpsgo_v8.ko
 mtk_gpu_hal.ko
 mtk_gpu_qos.ko
 mtk_gpufreq_mt6833.ko

@@ -100,7 +100,7 @@ powerhal_cpu_ctrl.ko
 touch_boost.ko
 mtk_ioctl_touch_boost.ko
 mtk_ioctl_powerhal.ko
-mtk_fpsgo.ko
+mtk_fpsgo_v8.ko
 fpsgo.ko
 widevine_driver.ko
 extdev_io_class.ko

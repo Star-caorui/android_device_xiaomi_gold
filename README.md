@@ -37,7 +37,7 @@ LineageOS (`patches/lineage/`):
 
 ## Kernel modules
 
-`modules/` lists which vendor modules go into the vendor ramdisk and `vendor_dlkm`, and which of them load and in what order. They started as stock's (OS3.0.5.0.VNQMIXM); `modules.load.vendor` also loads `wmt_drv.ko`, which the Wi-Fi, Bluetooth, GPS and FM drivers depend on, and no longer names Millet's modules.
+`modules/` lists which vendor modules go into the vendor ramdisk and `vendor_dlkm`, and which of them load and in what order. They started as stock's (OS3.0.5.0.VNQMIXM); `modules.load.vendor` also loads `wmt_drv.ko`, which the Wi-Fi, Bluetooth, GPS and FM drivers depend on, and no longer names Millet's modules. For 6.12 only FPSGO changed: its module is `mtk_fpsgo_v8.ko`, not `mtk_fpsgo.ko`.
 
 ## Credits
 
