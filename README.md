@@ -32,6 +32,8 @@ LineageOS (`patches/lineage/`):
 | `packages/apps/Updater` | Updater: Draw the banner pattern once | Ours, under review: [508380](https://review.lineageos.org/c/LineageOS/android_packages_apps_Updater/+/508380) |
 | `packages/modules/Bluetooth` | a2dp: Skip audio context reconfig for SW codecs | Ours, under review: [508408](https://review.lineageos.org/c/LineageOS/android_packages_modules_Bluetooth/+/508408) |
 | `external/setupcompat` | partnerconfig: Stop looking up a missing partner provider on every call (the setup wizard's language list stuttered without Google's setup wizard) | Ours, not sent upstream |
+| `build/release` | aconfig: Disable delete_cdma in cp2a | Ours, keeps 3GPP2/CSIM support on Android 17 |
+| `frameworks/opt/telephony` | telephony: Restore CDMA phone type selection | Ours, restores `PHONE_TYPE_CDMA_LTE` and RAT-based switching |
 | `system/core` | fastbootd: Always return false for GetDeviceLockStatus() | Mashopy's, from [Nothing-2A](https://github.com/Nothing-2A/android_system_core/commit/0d5990a96c5e6a404887f5575c5d00bcbbaaef74), for LKs patched with fenrir |
 | `system/fs/fs_mgr` | libfs_avb: Allow LKs patched with fenrir to boot on AOSP | Mashopy's, from [Nothing-2A](https://github.com/Nothing-2A/android_system_core/commit/8ff6e7a68523c3b870d8dcd5713c71ea15b43dd2) |
 

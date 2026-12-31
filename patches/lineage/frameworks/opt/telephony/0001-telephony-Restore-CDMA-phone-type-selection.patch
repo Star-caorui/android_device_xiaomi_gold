@@ -1,0 +1,135 @@
+From 817e849685648ecaa54f0e05c8bf7457199e6ae2 Mon Sep 17 00:00:00 2001
+From: Ayus Chatterjee <ayuschatterjee2003@gmail.com>
+Date: Fri, 18 Dec 2026 03:17:49 +0800
+Subject: [PATCH] telephony: Restore CDMA phone type selection
+
+Even with delete_cdma disabled, PhoneFactory.createPhone(),
+GsmCdmaPhone.initRatSpecific(), and GsmCdmaPhone.getPhoneType() now
+hardcode PHONE_TYPE_GSM in 26Q2, and ServiceStateTracker no longer calls
+updatePhoneObject() when the voice RAT changes.
+
+Restore PHONE_TYPE_CDMA_LTE startup when telephony.lteOnCdmaDevice=1 and
+switch mPrecisePhoneType dynamically in updatePhoneObject() based on the
+active voice radio technology so GSM/LTE SIMs stay on PHONE_TYPE_GSM while
+CDMA/CSIM SIMs can use CDMA2000.
+
+Change-Id: Ia140a692d2767d239fae9d5413d56ae906b87d15
+---
+ .../internal/telephony/GsmCdmaPhone.java      | 42 ++++++++++++++++---
+ .../internal/telephony/PhoneFactory.java      |  9 +++-
+ .../telephony/ServiceStateTracker.java        |  3 ++
+ 3 files changed, 48 insertions(+), 6 deletions(-)
+
+diff --git a/src/java/com/android/internal/telephony/GsmCdmaPhone.java b/src/java/com/android/internal/telephony/GsmCdmaPhone.java
+index 29a13da..4a349d6 100644
+--- a/src/java/com/android/internal/telephony/GsmCdmaPhone.java
++++ b/src/java/com/android/internal/telephony/GsmCdmaPhone.java
+@@ -581,10 +581,18 @@ public class GsmCdmaPhone extends Phone {
+ 
+         TelephonyManager tm = TelephonyManager.from(mContext);
+         UiccProfile uiccProfile = getUiccProfile();
+-        mCi.setPhoneType(PhoneConstants.PHONE_TYPE_GSM);
+-        tm.setPhoneType(getPhoneId(), PhoneConstants.PHONE_TYPE_GSM);
+-        if (uiccProfile != null) {
+-            uiccProfile.setVoiceRadioTech(ServiceState.RIL_RADIO_TECHNOLOGY_UMTS);
++        if (precisePhoneType == PhoneConstants.PHONE_TYPE_GSM || mFeatureFlags.deleteCdma()) {
++            mCi.setPhoneType(PhoneConstants.PHONE_TYPE_GSM);
++            tm.setPhoneType(getPhoneId(), PhoneConstants.PHONE_TYPE_GSM);
++            if (uiccProfile != null) {
++                uiccProfile.setVoiceRadioTech(ServiceState.RIL_RADIO_TECHNOLOGY_UMTS);
++            }
++        } else {
++            mCi.setPhoneType(PhoneConstants.PHONE_TYPE_CDMA);
++            tm.setPhoneType(getPhoneId(), PhoneConstants.PHONE_TYPE_CDMA);
++            if (uiccProfile != null) {
++                uiccProfile.setVoiceRadioTech(ServiceState.RIL_RADIO_TECHNOLOGY_1xRTT);
++            }
+         }
+     }
+ 
+@@ -674,7 +682,31 @@ public class GsmCdmaPhone extends Phone {
+     @UnsupportedAppUsage(maxTargetSdk = Build.VERSION_CODES.R, trackingBug = 170729553)
+     @Override
+     public int getPhoneType() {
+-        return PhoneConstants.PHONE_TYPE_GSM;
++        if (mFeatureFlags.deleteCdma() || mPrecisePhoneType == PhoneConstants.PHONE_TYPE_GSM) {
++            return PhoneConstants.PHONE_TYPE_GSM;
++        }
++        return PhoneConstants.PHONE_TYPE_CDMA;
++    }
++
++    @Override
++    public void updatePhoneObject(int voiceRadioTech) {
++        if (mFeatureFlags.deleteCdma()) return;
++
++        boolean isCdma = ServiceState.isCdma(voiceRadioTech);
++        boolean isGsm = ServiceState.isGsm(voiceRadioTech);
++        if (!isCdma && !isGsm) return;
++
++        int targetPhoneType = isCdma
++                ? (SystemProperties.getInt("telephony.lteOnCdmaDevice", 0) == 1
++                        ? PhoneConstants.PHONE_TYPE_CDMA_LTE
++                        : PhoneConstants.PHONE_TYPE_CDMA)
++                : PhoneConstants.PHONE_TYPE_GSM;
++
++        if (mPrecisePhoneType != targetPhoneType) {
++            logd("Switching phone type from " + mPrecisePhoneType + " to " + targetPhoneType
++                    + " for voiceRadioTech=" + voiceRadioTech);
++            initRatSpecific(targetPhoneType);
++        }
+     }
+ 
+     @Override
+diff --git a/src/java/com/android/internal/telephony/PhoneFactory.java b/src/java/com/android/internal/telephony/PhoneFactory.java
+index 918dcab..40d5a37 100644
+--- a/src/java/com/android/internal/telephony/PhoneFactory.java
++++ b/src/java/com/android/internal/telephony/PhoneFactory.java
+@@ -18,6 +18,7 @@ package com.android.internal.telephony;
+ 
+ import static android.telephony.TelephonyManager.HAL_SERVICE_RADIO;
+ 
++import static com.android.internal.telephony.PhoneConstants.PHONE_TYPE_CDMA_LTE;
+ import static com.android.internal.telephony.PhoneConstants.PHONE_TYPE_GSM;
+ 
+ import static java.util.Arrays.copyOf;
+@@ -32,6 +33,7 @@ import android.content.pm.PackageManager;
+ import android.net.LocalServerSocket;
+ import android.os.Build;
+ import android.os.Looper;
++import android.os.SystemProperties;
+ import android.preference.PreferenceManager;
+ import android.provider.Settings;
+ import android.provider.Settings.SettingNotFoundException;
+@@ -311,8 +313,13 @@ public class PhoneFactory {
+         TelephonyComponentFactory injectedComponentFactory =
+                 TelephonyComponentFactory.getInstance().inject(GsmCdmaPhone.class.getName());
+ 
++        int phoneType = (!sFeatureFlags.deleteCdma()
++                && SystemProperties.getInt("telephony.lteOnCdmaDevice", 0) == 1)
++                ? PHONE_TYPE_CDMA_LTE
++                : PHONE_TYPE_GSM;
++
+         return injectedComponentFactory.makePhone(context,
+-                sCommandsInterfaces[phoneId], sPhoneNotifier, phoneId, PHONE_TYPE_GSM,
++                sCommandsInterfaces[phoneId], sPhoneNotifier, phoneId, phoneType,
+                 TelephonyComponentFactory.getInstance(), sFeatureFlags);
+     }
+ 
+diff --git a/src/java/com/android/internal/telephony/ServiceStateTracker.java b/src/java/com/android/internal/telephony/ServiceStateTracker.java
+index f2e4fad..6966976 100644
+--- a/src/java/com/android/internal/telephony/ServiceStateTracker.java
++++ b/src/java/com/android/internal/telephony/ServiceStateTracker.java
+@@ -3141,6 +3141,9 @@ public class ServiceStateTracker extends Handler {
+                         + ServiceState.rilRadioTechnologyToString(
+                         mNewSS.getRilVoiceRadioTechnology()) + " at cell " + cid);
+             }
++            if (!mFeatureFlags.deleteCdma()) {
++                mPhone.updatePhoneObject(mNewSS.getRilVoiceRadioTechnology());
++            }
+         }
+ 
+         mReasonDataDenied = mNewReasonDataDenied;
+-- 
+2.47.3
+
+
