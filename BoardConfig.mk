@@ -82,10 +82,21 @@ BOARD_PREBUILT_DTBOIMAGE := $(TARGET_KERNEL_DIR)/dtbo.img
 BOARD_SYSTEM_KERNEL_MODULES_LOAD := $(strip $(shell cat $(TARGET_KERNEL_DIR)/system_dlkm.modules.load 2>/dev/null))
 BOARD_SYSTEM_KERNEL_MODULES := $(addprefix $(TARGET_KERNEL_DIR)/,$(BOARD_SYSTEM_KERNEL_MODULES_LOAD))
 
-GOLD_MODULES := $(DEVICE_PATH)/modules
-BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(GOLD_MODULES)/modules.load.vendor))
-BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(GOLD_MODULES)/modules.load.vendor_ramdisk))
-BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(strip $(shell cat $(GOLD_MODULES)/modules.load.recovery))
+# The kernel package says which vendor modules go where. An older one has no such lists, and without
+# them the images would build but not boot.
+GOLD_MODULE_LISTS := \
+    vendor_boot.modules.load \
+    vendor_boot.modules.load.recovery \
+    vendor_dlkm.modules.list \
+    vendor_dlkm.modules.load
+ifneq ($(wildcard $(TARGET_KERNEL_DIR)/boot.img),)
+$(foreach l,$(GOLD_MODULE_LISTS),$(if $(wildcard $(TARGET_KERNEL_DIR)/$(l)),, \
+    $(error $(TARGET_KERNEL_DIR) has no $(l): it needs a newer kernel package)))
+endif
+
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(TARGET_KERNEL_DIR)/vendor_dlkm.modules.load 2>/dev/null))
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(TARGET_KERNEL_DIR)/vendor_boot.modules.load 2>/dev/null))
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(strip $(shell cat $(TARGET_KERNEL_DIR)/vendor_boot.modules.load.recovery 2>/dev/null))
 
 GOLD_RECOVERY_TOUCH_MODULES := \
     mt6359p-accdet.ko \
@@ -94,7 +105,7 @@ GOLD_RECOVERY_TOUCH_MODULES := \
     focaltech_tp.ko \
     gt9916r.ko
 
-BOARD_VENDOR_KERNEL_MODULES := $(addprefix $(TARGET_KERNEL_DIR)/,$(strip $(shell cat $(GOLD_MODULES)/modules.list.vendor_dlkm)))
+BOARD_VENDOR_KERNEL_MODULES := $(addprefix $(TARGET_KERNEL_DIR)/,$(strip $(shell cat $(TARGET_KERNEL_DIR)/vendor_dlkm.modules.list 2>/dev/null)))
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES := $(addprefix $(TARGET_KERNEL_DIR)/,$(sort \
     $(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD) \
     $(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD) \
