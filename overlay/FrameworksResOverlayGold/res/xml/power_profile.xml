@@ -66,7 +66,6 @@
         <value>840000</value>
         <value>898000</value>
         <value>985000</value>
-        <value>1042000</value>
         <value>1129000</value>
         <value>1274000</value>
         <value>1418000</value>
@@ -78,13 +77,13 @@
         <value>2203000</value>
         <value>2306000</value>
         <value>2400000</value>
+        <value>2600000</value>
     </array>
     <array name="cpu.core_power.cluster1">
         <value>177.8</value>
         <value>178.41</value>
         <value>178.69</value>
         <value>178.93</value>
-        <value>179.64</value>
         <value>180.1</value>
         <value>179.39</value>
         <value>179.59</value>
@@ -96,6 +95,7 @@
         <value>195.6</value>
         <value>199.8</value>
         <value>201.7</value>
+        <value>238.8</value>
     </array>
     <item name="cpu.idle">5.4</item>
     <array name="memory.bandwidths">
