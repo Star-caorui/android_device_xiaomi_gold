@@ -36,6 +36,7 @@
       "Name": "CPUBigClusterMaxFreq",
       "Path": "/sys/devices/system/cpu/cpufreq/policy6/scaling_max_freq",
       "Values": [
+        "2600000",
         "2400000",
         "2203000",
         "2118000",

@@ -49,4 +49,9 @@ on property:sys.boot_completed=1
     write /dev/cpuctl/top-app/cpu.uclamp.latency_sensitive 0
     write /dev/cpuctl/background/cpu.uclamp.min 0
     write /dev/cpuctl/background/cpu.uclamp.latency_sensitive 0
+
+    # Let the big cluster use 2600 MHz, its boost OPP. Last in this block, and this file's
+    # blocks run after init.mt6833.rc's, which imports it: by now ut_fix_freq_idx "0 0"
+    # (row 0 is 2600 MHz) and the boot time uclamp.min of 100 are gone.
+    write /sys/devices/system/cpu/cpufreq/boost 1
     
