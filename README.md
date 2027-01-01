@@ -29,7 +29,6 @@ LineageOS (`patches/lineage/`):
 
 | Project | Patch | From |
 | --- | --- | --- |
-| `packages/apps/Updater` | Updater: Draw the banner pattern once | Ours, under review: [508380](https://review.lineageos.org/c/LineageOS/android_packages_apps_Updater/+/508380) |
 | `packages/modules/Bluetooth` | a2dp: Skip audio context reconfig for SW codecs | Ours, under review: [508408](https://review.lineageos.org/c/LineageOS/android_packages_modules_Bluetooth/+/508408) |
 | `external/setupcompat` | partnerconfig: Stop looking up a missing partner provider on every call (the setup wizard's language list stuttered without Google's setup wizard) | Ours, not sent upstream |
 | `system/core` | fastbootd: Always return false for GetDeviceLockStatus() | Mashopy's, from [Nothing-2A](https://github.com/Nothing-2A/android_system_core/commit/0d5990a96c5e6a404887f5575c5d00bcbbaaef74), for LKs patched with fenrir |
